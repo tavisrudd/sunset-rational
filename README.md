@@ -1,5 +1,7 @@
 # The Rational Exceptional Fibres of the Binary Five-Edge Sunset Pencil
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25811287-blue.svg)](https://doi.org/10.5281/zenodo.25811287) · Originally published 2026-12-30 ([10.5281/zenodo.25811288](https://doi.org/10.5281/zenodo.25811288))
+
 Tavis Rudd · December 2026
 
 [Paper](https://tavisrudd.github.io/sunset-rational/sunset-rational.pdf) · [Source](sunset-rational.tex) · [Verification](verification/README.md)
@@ -27,7 +29,7 @@ AI-assisted material, and assumes responsibility for all content.
 
 ## Citation
 
-Tavis Rudd, *The Rational Exceptional Fibres of the Binary Five-Edge Sunset Pencil*, preprint, December 2026.
+Tavis Rudd, *The Rational Exceptional Fibres of the Binary Five-Edge Sunset Pencil*, preprint, December 2026, DOI [10.5281/zenodo.25811287](https://doi.org/10.5281/zenodo.25811287).
 
 ## License
 
