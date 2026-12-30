@@ -1,0 +1,166 @@
+\pdftrailerid{}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=29mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The Rational Exceptional Fibres of the Binary Five-Edge Sunset Pencil},pdfauthor={Tavis Rudd},pdfsubject={Dyadic Galois images of Calabi--Yau threefolds}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\GSp}{\operatorname{GSp}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\evidence}[1]{}
+\newcommand{\EvidenceHash}{b3f3b40afc2c0002c3e4dce0ff0fee747be9188e3cb23f256d45eb30216157b0}
+\input{reader-annotations}
+\title{The Rational Exceptional Fibres of the Binary Five-Edge Sunset Pencil}
+\author{Tavis Rudd}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove that the dyadic Galois image on the full third cohomology
+of the five-edge sunset pencil with masses $1,2,4,8,16$ is open
+in $\GSp_{12}(\Q_2)$ at every smooth rational parameter except
+$4,16,64,256$. At these four parameters an elliptic curve contributes
+a two-dimensional summand. We label vanishing cycles by signed sums
+of the masses and use their intersections to turn failure of an
+inertia test into a finite set of rational unit equations.
+The proof is computer-assisted and imposes no height bound on the parameter.
+\end{abstract}
+
+\section{The exceptional fibres}\label{sec:intro}\ReaderFocus{thm:rational-image}
+
+At a threshold of the sunset pencil a three-sphere collapses.
+For a fixed rational fibre we can see that sphere arithmetically
+at a prime where the parameter meets the threshold. Which fibres
+have open Galois image?
+
+Put $a_i=4^i$ for $0\le i\le4$. In the projective torus with
+coordinates $x_i$ consider
+\begin{equation}\label{eq:pencil}
+  \left(\sum_{i=0}^4 a_i x_i\right)
+  \left(\sum_{i=0}^4 1/x_i\right)=s.
+\end{equation}
+Here $s$ is momentum squared. The signed sums of the five masses
+are the odd integers from $-31$ to $31$, each occurring once.
+Write $U$ for the affine line with zero and the sixteen squares
+$1^2,3^2,\ldots,31^2$ removed. For $s\in U(\Q)$ let $X_s$ be
+the smooth projective threefold obtained by the small resolution
+in Section~\ref{sec:geometry}. Write
+$V_s=H^3_{\mathrm{\acute et}}(X_{s,\overline{\Q}},\Q_2)$.
+The cup product makes the Galois action symplectic up to a multiplier.
+
+\begin{theorem}[Computer-assisted]\label{thm:rational-image}\uses{eq:pencil,prop:model}\evidence{units,last}
+For $s\in U(\Q)$ the image of the absolute Galois group of $\Q$
+on $V_s$ is open in $\GSp_{12}(\Q_2)$ if and only if
+\[
+                        s\notin\{4,16,64,256\}.
+\]
+In the open cases the image stays open over every finite extension.
+In each exceptional case a two-dimensional elliptic summand splits
+off over a number field.
+\end{theorem}
+
+The four values arise when two of the six coefficients
+$(1,4,16,64,256,s)$ coincide. The difficulty is to exclude every
+other rational value. We use the same integers twice, first to
+index cycles and then to bound the set on which a local test can fail.
+
+Pass to the line $z^2=s$. If $a$ is a five-bit integer, reversing
+the signs in its occupied positions gives $t_a=31-2a$.
+For example, $31^2-2=7\cdot137$. In $\Q(\sqrt{2})$ the two places
+over $137$ see $z$ reduce to $31$ and $-31$. Thus one rational
+prime supplies two transvections. The corresponding labels differ
+in all five bits. We will see that this makes their directions
+nonorthogonal, just as a change of one bit would.
+
+Join two directions when their pairing is nonzero. A connected
+set spanning all twelve dimensions suffices for openness.
+We compute the pairing in Section~\ref{sec:lattice} and transfer
+the labels to inertia in Section~\ref{sec:local}. When too few
+directions are available, write $s$ in lowest terms if it is a
+nonsquare, and a chosen square root in lowest terms otherwise.
+Five linear expressions in this numerator and denominator must
+then have no prime factor greater than $31$.
+Three such expressions already determine a rational unit equation.
+Sections~\ref{sec:reduction} and~\ref{sec:census} give the reduction
+and the exact finite computation. Of the six parameters left,
+$153$ needs one further Frobenius calculation and $217$ admits
+a proof with no isolated threshold at all.
+
+\paragraph{From a Feynman integral to a threefold.}
+The five edges join the same two vertices, so the graph has four
+independent loops. In the terminology of Klemm, Nega and
+Safari~\cite[Introduction and (2.1)]{KNS} this is the four-loop
+banana graph. Equation~\eqref{eq:pencil} sets the denominator of
+their integral to zero on the torus. The integration simplex has a
+boundary. Taking the maximal cut leads instead to periods over closed
+cycles on the threefold. It is the Galois action on the cohomology
+of this threefold that we study.
+
+Inverting the coordinates gives the five-parameter Hulek--Verrill
+family restricted to a line~\cite[(1.1)--(1.2)]{Mirror}. In the
+six-coordinate description the momentum squared plays the same
+role as a squared mass. When two coefficients agree, the corresponding
+coordinates can be chosen opposite, cancelling in both equations.
+Hulek and Verrill~\cite[\S5]{HV} use the resulting ruled surfaces
+to exhibit elliptic subspaces of middle cohomology. Candelas,
+de la Ossa, Kuusela and McGovern~\cite[\S6]{CDKM} describe this
+splitting in terms of the exchange of the two coordinates.
+This explains why the four values in Theorem~\ref{thm:rational-image}
+are natural candidates. The fifth possible equality, at $s=1$,
+occurs on a singular fibre.
+
+\paragraph{What specialization must decide.}
+Motion around a singular fibre acts on the cohomology of a nearby
+smooth fibre. Fixing a rational parameter leaves a different group
+acting on the same space, namely the Galois group of the ground field.
+For a family over a smooth curve over a number field,
+Cadoret and Tamagawa~\cite[Theorem~1.1]{CT} prove a finiteness
+theorem under their geometric strict rational perfectness hypothesis.
+Among points of bounded degree, only finitely many have specialized
+image that fails to be open in the generic image. Even when the generic image is open in the
+ambient group, this leaves the individual points to be found.
+
+An instructive example is the symmetric Hulek--Verrill pencil
+studied by Xiao and Wu~\cite[Theorem~2.2.1]{XW}. On a rank-four
+quotient they single out the parameter $-1/7$ in their coordinate
+and prove absolute irreducibility at $31$ for every other smooth
+rational parameter. Here the five masses are distinct. We ask for
+openness at $2$ on the full twelve-dimensional $H^3$. A proper
+subgroup can act irreducibly, so we must control the size of the
+group as well as its invariant subspaces.
+
+Section~\ref{sec:local} connects the two group actions. If a signed
+parameter meets just one nonzero threshold modulo an odd prime in
+the situation of Lemma~\ref{lem:isolated}, inertia detects the
+corresponding vanishing cycle. A shortage of these directions
+forces a rational unit equation, for which von K\"anel and
+Matschke~\cite[Theorem~A]{vKM} give the exact count of solution classes
+used in Table~\ref{tab:unit-census}.
+
+\input{geometry}
+\input{lattice}
+\input{local}
+\input{census}
+\input{last}
+\input{elliptic}
+\input{conclusion}
+\input{references}
+\end{document}

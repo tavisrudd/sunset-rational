@@ -1,0 +1,22 @@
+{
+  "creators": [
+    {
+      "name": "Rudd, Tavis",
+      "orcid": "0009-0003-6405-3275",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "The Rational Exceptional Fibres of the Binary Five-Edge Sunset Pencil",
+  "description": "We prove that the dyadic Galois image on the full third cohomology of the five-edge sunset pencil with masses 1, 2, 4, 8, 16 is open in GSp₁₂(ℚ₂) at every smooth rational parameter except 4, 16, 64, 256. At these four parameters an elliptic curve contributes a two-dimensional summand. We label vanishing cycles by signed sums of the masses and use their intersections to turn failure of an inertia test into a finite set of rational unit equations. The proof is computer-assisted and imposes no height bound on the parameter.",
+  "keywords": [
+    "Galois representations",
+    "Calabi-Yau threefolds",
+    "Sunset pencil",
+    "Picard-Lefschetz theory",
+    "S-unit equations"
+  ]
+}

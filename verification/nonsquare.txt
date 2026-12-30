@@ -1,0 +1,23 @@
+miss 153 1 5 10
+miss 217 1 0 0
+total 13812
+153 with 89 (5, 12)
+217 Lie 73
+hist 0 0 1
+hist 1 12 3
+hist 2 12 19
+hist 3 12 39
+hist 4 12 63
+hist 5 10 1
+hist 5 12 52
+hist 6 12 95
+hist 7 12 129
+hist 8 12 178
+hist 9 12 264
+hist 10 12 323
+hist 11 12 497
+hist 12 12 746
+hist 13 12 1292
+hist 14 12 2317
+hist 15 12 4152
+hist 16 12 3641

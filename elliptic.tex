@@ -1,0 +1,91 @@
+\section{The four elliptic summands}\label{sec:elliptic}\ReaderFocus{prop:elliptic}
+
+When $s$ repeats a squared mass, two coordinates can cancel in
+both sums defining the threefold. Their common scale then traces a
+line and the other coordinates trace an elliptic curve. The self-intersection of this
+ruled surface detects the curve in middle cohomology.
+
+\begin{proposition}\label{prop:elliptic}
+For $s\in\{4,16,64,256\}$, a smooth elliptic curve $E$ gives
+a two-dimensional summand
+$H^1_{\mathrm{\acute et}}(E_{\overline{\Q}},\Q_2)(-1)$ of $V_s$
+over a finite extension of $\Q$. In particular the image on $V_s$
+is not open.
+\uses{eq:pencil,prop:model}
+\end{proposition}\ReaderCites{HV,Fulton,Hartshorne,Hironaka,Wlo}
+\begin{proof}
+Write $c=(a_0,a_1,a_2,a_3,a_4,s)$. Setting $Y_{i+1}=1/x_i$
+for $0\le i\le4$ and $Y_6=-\sum_{j=1}^5Y_j$ presents the open
+fibre in projective coordinates as
+\[
+    \sum_{j=1}^6 Y_j=0,\qquad
+    \sum_{j=1}^6 c_j/Y_j=0,\qquad \prod_{j=1}^6Y_j\ne0.
+\]
+All six entries play the same role here
+\cite[Lemma 3.4 and Corollary 3.5]{HV}. Permute the coefficients to
+$(d,d,b_1,b_2,b_3,b_4)$ and call the small resolution for this
+order $X'$. Every signed sum of the six roots is odd, and the
+same holds for the remaining four roots. Thus $X'$ is smooth and
+the pair satisfies \cite[condition (25)]{HV}.
+
+On $Y_1+Y_2=0$ the three coordinates $(Y_3:Y_4:Y_5)=(u:v:w)$
+describe the plane cubic
+\begin{equation}\label{eq:equal-curve}
+    E\colon\quad
+    (u+v+w)(b_1vw+b_2uw+b_3uv)=b_4uvw.
+\end{equation}
+The derivative test of Proposition~\ref{prop:model} with three
+coordinates gives smoothness on the torus by the four-root
+condition. On the boundary the three coordinate vertices are
+smooth since each has a nonzero linear term. Along $u=0$ with
+$vw\ne0$, the restriction $b_1vw(v+w)$ has a simple zero, and
+the other sides give the same test by permutation. Use a coordinate vertex as
+origin. Over a general point of $E$ the free ratio $Y_1/w$
+parametrizes the ruling.
+
+We compute the cylinder pairing of
+\cite[Definitions 5.5--5.7 and Lemma 5.8]{HV} directly on $X'$.
+Write $E^\circ$ for the complement of the six boundary points.
+Above it the surface is $E^\circ\times\mathbf P^1$. To check both
+ends of a ruling, put the cancelling pair first as $Y_1$ tends
+to zero, and last as $Y_1$ tends to infinity. In the ratios
+$u_j=Y_j/Y_{j+1}$ after reordering, only $u_2$ vanishes at the
+first end and only $u_3$ at the second. The ratio within the pair
+is $-1$. These charts recover the base point from the ratios of
+the other three coordinates and give $Y_1/w$ or its inverse
+as fibre coordinate. In particular the surface is embedded there
+and misses all nodes.
+
+Take two oriented loops on $E^\circ$ intersecting transversely once.
+The cylinders above them have intersection of absolute value two
+in $X'$. Indeed the self-intersection formula~\cite[Section~6.3]{Fulton} inserts the first
+Chern class of the normal line to the surface on their common ruling.
+By adjunction and the trivial canonical bundle of $X'$ this line
+has degree $-2$ on the ruling. The closure of the incidence surface
+in $E\times X'$ has codimension two and sends these loops to the
+cylinders. It therefore induces an injection from $H^1(E)(-1)$
+into $H^3(X')$ with nondegenerate image. Comparison gives the
+same conclusion in dyadic cohomology.
+
+It remains to compare the compactifications before and after the
+permutation. Both $X'$ and $X_s$ have trivial canonical bundle by
+the residue calculation in Proposition~\ref{prop:model}. Resolve the closure of the graph in their product
+by embedded resolution in characteristic zero~\cite{Hironaka},
+in the form of \cite[Theorem~1.0.2]{Wlo}. On this common smooth
+projective resolution the volume forms pull back to proportional
+forms by birational invariance of top forms. For either projection
+the zero divisor of the pullback has precisely the exceptional
+prime divisors as support, by the Jacobian criterion. The birational
+map is therefore an isomorphism outside sets of codimension at least
+two on both sides. The graph and its transpose act inversely on
+cohomology. Indeed, their composition equals the diagonal with
+multiplicity one on the common open. Any remaining cycle is supported
+on a product of two sets of dimension at most one, which cannot
+support an algebraic cycle of dimension three.
+
+All correspondences are defined over a finite extension. The
+orthogonal complement of the transferred plane supplies its
+Galois-stable complement over that field. An open image would
+remain open there and act irreducibly, a contradiction.
+\uses{eq:pencil,eq:chart,prop:model}
+\end{proof}

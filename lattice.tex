@@ -1,0 +1,264 @@
+\section{A marked lattice of vanishing cycles}\label{sec:lattice}\ReaderFocus{prop:marked-lattice}
+
+We need to recognize when two vanishing spheres intersect, even
+when their paths to a common fibre are unknown. The ordinary
+intersection form on their span is even. Dividing it by two
+before reducing modulo two retains precisely the information we need.
+
+Invert the torus coordinates and divide \eqref{eq:pencil} by $s$.
+With $q_i=a_i/s$ the equation in the new coordinates $y_i$ is
+\[
+       \phi_q(y)=\left(\sum y_i\right)\left(\sum q_i/y_i\right)=1 .
+\]
+Allow the five $q_i$ to vary independently. Start in the positive
+chamber $\sum\sqrt{q_i}<1$ and denote the positive real cycle by
+$\delta$. Write $T_i$ for a positive turn of $q_i$ in the region
+$\sum\sqrt{|q_i|}<1$ and $\delta_b=\prod_i T_i^{b_i}\delta$
+for $b\in\Z^5$. These turns commute. Let $J$ be the intersection
+form on middle homology modulo torsion.
+
+\begin{proposition}\label{prop:marked-lattice}\ReaderInteractive{distance}\uses{prop:model,eq:pencil}
+The $\Z_2$-span $L$ of the translates has rank twelve. On $L$
+the form $J=2J_0$ has $J_0$ perfect, and $(T_i-I)^2=0$.
+Put $V=L/2L$ and $B_0=J_0\bmod 2$. The binary translates
+$v_a=\delta_a\bmod 2L$, using the bits of $a$ as a vector,
+span $V$ and satisfy
+\begin{equation}\label{eq:distance}
+ B_0(v_a,v_b)=1\quad\Longleftrightarrow\quad
+       \text{the labels differ in one or five bits}.
+\end{equation}
+The labels of even and odd Hamming weight span complementary isotropic six-spaces.
+In each space use even strings $x$ as indices, by complementing
+the odd labels. The corresponding vectors have coordinates
+$p_x=(1,x,q(x))$, where $q(x)=|x|/2\bmod 2$ and $|x|$ counts ones.
+\end{proposition}
+
+Halving the form takes place on the translate lattice $L$ before
+saturation. In fact its index in the ambient dyadic lattice is
+$2^6$, since the ambient intersection form is unimodular by
+Poincaré duality~\cite[Theorems~3.2 and~3.30]{Hatcher} and the determinant on $L$ has valuation twelve.
+
+We compute one period near the coordinate origin and continue
+it back to the first threshold. Its logarithmic coefficient measures
+intersection with $\delta$. A real integral fixes the scale.
+
+Candelas and collaborators~\cite[\S6.2, (6.4)]{Mirror} recover
+vanishing vectors by numerical continuation of periods and symmetry.
+For our reduction modulo two it matters which integral lattice these
+vectors generate. We compute their intersections directly.
+
+The real cycle here is the one in Iritani's residue description
+of the imaginary part of the banana amplitude~\cite[Remark~6]{Ia}.
+His asymptotics~\cite[Remark~3, (4)]{Ia} describe the
+leading logarithms of this period at large momentum. For a related
+use of a positive cycle and a Mellin transform to identify periods
+on the mirror bicubic see Long~\cite[Lemmas~10 and~19]{Attractors}.
+We keep all five mass ratios independent to track separate turns
+about zero. Returning to the collapsing sphere then determines the
+integer by which each continued cycle changes.
+
+\subsection{The positive period}\label{sec:period}\ReaderPartOf{prop:marked-lattice}
+
+On the positive orthant modulo common scaling, $\log\phi_q$ is
+proper and strictly convex in logarithmic coordinates. Indeed
+its Hessian is the sum of two weighted variances with kernel the
+constant vectors. Its minimum is $2\log\sum\sqrt{q_i}$ by
+Cauchy--Schwarz. Hence the level $\phi_q=1$ is a three-sphere
+shrinking at the aligned threshold. Orient it to make the period
+of the logarithmic residue positive. With $\delta_0^{\rm D}$ the
+Dirac distribution at zero, that period is
+\begin{equation}\label{eq:period}
+ P(q)=\int_{y_i>0}\delta_0^{\rm D}(1-\textstyle\sum y_i)
+ \delta_0^{\rm D}(1-\textstyle\sum q_i/y_i)\prod_i dy_i/y_i .
+\end{equation}
+The first constraint fixes scale, since the logarithmic volume
+splits as $d\log\sum y_i$ wedged with the four projective log
+differentials. The second takes the residue. Equivalently this
+is the density, for logarithmic measure, of the coordinatewise
+product of two simplices with these logarithmic measures.
+Extend it by zero outside the chamber. Dirichlet integration on
+the two simplices gives, for $\Re h_i>0$ and $H=\sum h_i$,
+\begin{equation}\label{eq:mellin}
+ \int P(q)\prod_i q_i^{h_i}\,dq_i/q_i
+       =\prod_i\Gamma(h_i)^2/\Gamma(H)^2 .
+\end{equation}
+
+Work in $\mathcal A=\C[h_0,\ldots,h_4]/(h_i^2:0\le i\le4)$.
+Write $[h_*]$ for extraction of the coefficient of $\prod h_i$.
+For $r$ a nonnegative multi-index put $|r|=\sum r_i$ and use
+rising factorials. Define
+\begin{align}
+ D(h)&=H^2\prod_i\Gamma(1+h_i)^2/\Gamma(1+H)^2,\label{eq:factor}\\
+ Y(q,h)&=q^{-h}\sum_{r\ge0}q^r
+       \frac{(1-H)_{|r|}^2}{\prod_i(1-h_i)_{r_i}^2}.\label{eq:series}
+\end{align}
+
+\begin{lemma}\label{lem:series}\uses{eq:mellin,eq:series,eq:factor}
+In the chamber, $P(q)=[h_*]D(h)Y(q,h)$.
+\end{lemma}
+\begin{proof}
+Write $\theta_i=q_i\partial_{q_i}$ and $\theta=\sum\theta_i$.
+The Mellin recurrence gives
+$\theta_i^2P=q_i(1+\theta)^2P$. Indeed testing on monomials
+with exponents $h_i-1$ for positive integral $h_i$ gives this
+identity by adjunction. The extended density is integrable by
+\eqref{eq:mellin}, and moments determine compactly supported
+distributions by analyticity of their Fourier transforms.
+
+The coefficients of $Y$ solve the same equations by the adjacent
+term ratios and $h_i^2=0$. Their series converge normally on local
+log branches in $\sum\sqrt{|q_i|}<1$ away from coordinate zeros.
+At total degree $k$ the scalar sum in absolute value is bounded by
+$(\sum\sqrt{|q_i|})^{2k}$ by the multinomial theorem. Taking the
+finite jets of the factorial ratios costs at most a fixed power
+of $1+\log(k+2)$ by expanding their products.
+
+The 32 functions are independent. Their constant terms are the
+distinct squarefree monomials in $-\log q_i$, and along
+$q_i=\exp(-c_i R)$ for arbitrary $c_i>0$ the remaining terms
+decay exponentially as $R\to\infty$. They also exhaust the local
+solutions. At a point with $25\max|q_i|<1$, squarefree Euler
+derivatives determine all derivatives. For each repeated index
+choose one repeated pair and differentiate its equation to the
+required order. At that order the unknown derivatives on the
+right have absolute row sum at most $25\max|q_i|$, giving an
+invertible system. Induct on the order. The period is real analytic in the chamber by smooth proper variation. Thus $P=[h_*]D_*Y$
+for a constant $D_*\in\mathcal A$, by the perfect coefficient
+pairing and analytic continuation.
+
+To recover $D_*$ we isolate the Laurent coefficients that determine
+the constant log polynomial. Choose $d_i\in\{1,2\}$ independently.
+Choose weights $w_{ij}$, $1\le j\le15$, with
+$\sum_j w_{ij}j^b=\mathbf1_{b=-d_i}$ for $-2\le b\le12$.
+This is a Vandermonde system after column scaling.
+Replace each $q_i^{h_i}$ in \eqref{eq:mellin} by
+$\psi_i(q_i)=\sum_j w_{ij} q_i^{j\epsilon}$.
+On the right this selects the coefficient of $\prod h_i^{-d_i}$
+times $\epsilon^{-\sum d_i}$ up to $O(\epsilon^5)$, since
+each pole has order at most two and every other surviving term
+has some exponent at least thirteen.
+
+On the left replace $P$ by its constant log polynomial on the
+whole unit cube. The error is again $O(\epsilon^5)$.
+Indeed $|\psi_i(q)|$ is bounded both by a constant times $q^\epsilon$
+and by a constant times $(\epsilon|\log q|)^{13}$ by Taylor's formula.
+Outside a small cube about zero use the latter bound in one coordinate
+bounded below. The other four integrations cost $O(\epsilon^{-8})$
+by \eqref{eq:mellin} with exponent one in the chosen coordinate,
+or by direct log integration. Inside the cube the remainder is
+$O((\sum q_i)\prod(1+|\log q_i|))$, so use the Taylor bound in
+the coordinate carrying $q_i$. Integrating the polynomial now
+extracts the coefficient of $\prod_{d_i=2}(-\log q_i)$ with
+the same power of $\epsilon$. Thus $D_*$ is the Mellin transform
+multiplied by $\prod h_i^2$ and reduced in $\mathcal A$, as claimed.
+\uses{eq:period,eq:mellin,eq:factor,eq:series}
+\end{proof}
+
+\subsection{The intersection scale}\label{sec:scale}\ReaderPartOf{prop:marked-lattice}
+
+Fix positive $p_i$ of sum one and set $q_i=p_i^2 u$,
+$0<u<1$. Put $d=\prod_i p_i$ and $D_u=u\partial_u$.
+Write $P_b$ for the period after the turns $b$, so each logarithm
+in the series increases by $2\pi\mathrm i b_i$. Define
+\[
+ \chi(b)=\prod_i(b_i+1)-2\prod_i b_i+\prod_i(b_i-1).
+\]
+\begin{lemma}\label{lem:scale}\uses{lem:series,eq:period}\ReaderCites{PL,Regular,DLMF}
+Up to one common sign, $J(\delta,\delta_b)=\chi(b)$ for all
+$b\in\Z^5$.
+\end{lemma}
+\begin{proof}
+At the minimum put $y_i=p_i e^{w_i}$ with $w_4=0$. Then
+$\phi_q=u(1+w^tAw+O(|w|^3))$, with
+$A=\operatorname{diag}(p')-p'(p')^t$ for the first four entries
+$p'$ and $\det A=d$. The terms of degree at least three can be absorbed
+into an analytic symmetric matrix with constant term $A$. Its
+positive square root gives local quadratic coordinates by the inverse
+function theorem. Thus \eqref{eq:period} gives
+\begin{equation}\label{eq:real}
+ P=\pi^2(1-u)/\sqrt d+O((1-u)^2).
+\end{equation}
+Indeed the integral of the Dirac density for $|w|^2=r$ in
+four real variables is $\pi^2 r$. The Jacobian at zero contributes
+$1/\sqrt d$, the radial parameter is $u^{-1}-1$ and the delta
+scaling contributes $1/u$. Spherical averaging removes odd terms
+and gives a holomorphic germ in $1-u$.
+
+For the continued period use the weights
+\[
+ W_k=\sum_{|r|=k}\binom{k}{r}^{\!2}p^{2r}
+     \sim \frac{1}{16\pi^2 k^2\sqrt d}.
+\]
+To see the estimate, integrate $|\sum p_i e^{\mathrm i w_i}|^{2k}$
+on the four-torus with probability Haar measure. The unique
+maximum is at zero with quadratic loss $w^tAw$. Scaling by
+$k^{-1/2}$ gives the Gaussian integral, with an exponentially
+small tail away from zero.
+
+Divide the factorial coefficient in \eqref{eq:series} by
+$\binom{k}{r}^2$ and include $p^{-2h}$. As $r_i/k\to p_i$
+the ratio tends to $\prod_i\Gamma(1-h_i)^2/\Gamma(1-H)^2$.
+Stirling's formula~\cite[5.11.1]{DLMF} gives the cancelling powers
+$k^{-2H}\prod_i r_i^{2h_i}$, uniformly for jets near zero.
+Outside any fixed neighbourhood of $p$, the total weight is
+exponentially small by the binomial tail bound in each coordinate
+(the squares of the probabilities are at most the probabilities).
+The logarithmic bound in Lemma~\ref{lem:series} therefore permits
+averaging this limit. Applying $D_u^2$ multiplies by $(k-H)^2$.
+Since $(1-u)\sum_{k\ge1}u^k\to1$, the limit of the coefficients
+gives
+\begin{align}
+ \lim_{u\uparrow1}(1-u)D_u^2P_b
+ &=\frac{1}{16\pi^2\sqrt d}
+ [h_*]e^{-2\pi\mathrm i b\cdot h}
+       \left(\frac{\sin\pi H}{\pi}\right)^2 \notag\\
+ &=\frac{(-2\pi\mathrm i)^3}{16\pi^2\sqrt d}\chi(b).
+ \label{eq:complex}
+\end{align}
+Here $u^{-H}\to1$. Euler's reflection formula~\cite[5.5.3]{DLMF} cancels the
+individual gamma pairs modulo $h_i^2$ and gives the sine factor
+in the sum variable. The last equality expands the sine square.
+
+At $u=1$ there is just one ordinary double point. The minimum is $u$, so $1-u$ is a smoothing parameter of order one.
+Picard--Lefschetz~\cite[Exp.~XIV, Theorem~3.2.11]{PL} says that subtracting
+\[
+ \pm J(\delta,\delta_b)P\log(1-u)/(2\pi\mathrm i)
+\]
+from $P_b$ leaves a single-valued period expression. The sign
+depends only on conventions. This difference is meromorphic by
+regular singularity of Gauss--Manin~\cite[II, Theorem~7.9]{Regular}. A pole would
+make the limit in \eqref{eq:complex} infinite, so it is holomorphic.
+By \eqref{eq:real} the logarithmic term contributes
+$\pm J(\delta,\delta_b)\pi^2/(2\pi\mathrm i\sqrt d)$ to the limit.
+Comparing the two coefficients proves the formula.
+\uses{prop:model,lem:series,eq:real,eq:complex}
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:marked-lattice}]
+Invariance gives $J(\delta_a,\delta_b)=\pm\chi(b-a)$.
+All entries are even by reduction of the two outer products
+modulo two. On binary labels the half-pairing is odd precisely
+at distances one and five. For mixed signs both outer products
+vanish, while for a single sign at distance $j>0$ one outer
+product has magnitude $2^j$. The middle product contributes
+only at distance five.
+
+To compute the rank, index each parity by the even subspace
+$E\subset\F_2^5$ as in the statement. The cross pairing is
+$1+q(x+y)$, since even distances zero and four give one.
+The polar form $\beta$ of $q$ is the dot product on $E$,
+nondegenerate since the all-ones vector is odd. Thus the
+cross matrix factors through the vectors $p_x$ with middle matrix
+\[
+ \begin{pmatrix}1&0&1\\0&\beta&0\\1&0&0\end{pmatrix}.
+\]
+These vectors span six dimensions since $q$ has nonzero polar
+form and the affine coordinate functions are independent.
+The cross matrix has rank six. Each parity is isotropic, so the
+full matrix has rank twelve. By Proposition~\ref{prop:model} this
+exhausts the ambient dimension. It also proves perfection of
+$J_0$ on $L$ and the asserted coordinates. Finally $\chi$ is
+affine in each variable separately. Taking a second difference
+pairs $(T_i-I)^2\delta_b$ to zero with every translate, as required.
+\proves{prop:marked-lattice}\uses{lem:scale,prop:model,eq:distance}
+\end{proof}

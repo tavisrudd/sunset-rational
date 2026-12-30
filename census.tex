@@ -1,0 +1,249 @@
+\section{Five smooth differences}\label{sec:reduction}\ReaderFocus{prop:five}
+
+Every prime greater than $31$ that divides a threshold difference isolates
+a signed threshold. We can therefore discard the prime itself and
+remember just the vertex of the graph that it supplies. We first
+count how many vertices we can afford to lose.
+
+Let $S$ be the primes at most $31$. Call a nonzero integer
+\emph{$S$-smooth} if all its prime factors belong to $S$. Write
+$s=A/B$ in lowest terms with $B>0$. When $s$ is a square we also
+write $z=m/n$ in lowest terms with $n>0$, allowing either square
+root. The parity of a vertex $a$ is the parity of the number of ones
+in its five-bit expansion.
+
+\begin{proposition}\label{prop:five}\uses{prop:marked-lattice}
+Suppose the dyadic image at $s$ is not open.
+\begin{enumerate}
+\item If $s$ is a nonsquare, at least five of the sixteen integers
+$A-Bt^2$, for $t=1,3,\ldots,31$, are $S$-smooth.
+\item If $s$ is a square, one choice of $z$ gives at least five
+$S$-smooth values of $m-nt_a$ among the sixteen even vertices $a$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Join vertices at Hamming distance one or five. By
+Proposition~\ref{prop:marked-lattice}, the two parity classes give
+two complementary six-dimensional spaces in $V$. In each, any
+eleven of the sixteen vectors span. To see this, evaluate a nonzero
+linear form on the vectors $p_x=(1,x,q(x))$ indexed by even strings
+$x$. The resulting function $f$ is a nonzero affine form or the
+sum of $q$ and an affine form. In the first case there are at most
+eight zeros. In the second case
+\[
+ \left(\sum_x(-1)^{f(x)}\right)^2
+   =\sum_h\sum_x(-1)^{f(x+h)+f(x)}=16.
+\]
+Indeed, for each nonzero even string $h$, the exponent in the
+inner sum is affine with nonzero linear part by nondegeneracy of
+the polar form of $q$. Hence there are at most ten zeros.
+
+We retain vertices for which the corresponding integer has a prime
+divisor $p>31$. The denominator is prime to $p$, and distinct
+signed thresholds differ by a nonzero even integer of absolute
+value at most $62$. Thus the local hypotheses of
+Lemma~\ref{lem:isolated} hold. It suffices by Lemma~\ref{lem:span}
+to show that the retained graph is connected and spans $V$.
+
+\emph{Nonsquares.}
+Each retained square $t^2$ gives both complementary vertices by the
+two places over $p$. Contract the edge joining each such pair.
+The resulting graph lies in the five-cube modulo complementation.
+If at most four pairs are missing, this graph is connected. Indeed,
+up to translation and coordinate permutation two distinct nonadjacent
+vertices are represented by the empty set and $\{1,2\}$. Five
+paths between them have the following lists of interior vertices,
+where a string of digits denotes a subset of coordinates.
+\[
+ 1,\qquad 2,\qquad 3\to34,\qquad 4\to45,\qquad 5\to53.
+\]
+For example, $34$ is adjacent to $345$, the complement of $12$.
+The interiors are disjoint even after identifying complements, so
+one path survives. Expanding the contracted edges preserves
+connectivity. With at least twelve vertices of each parity the
+spanning condition also holds.
+
+\emph{Squares.}
+Now each retained $t_a$ gives just its own vertex. Suppose at most
+four vertices of each parity are missing. In the full graph each
+vertex has six neighbours of the opposite parity. Two distinct
+vertices of the same parity have two common neighbours. At distance
+two, either differing bit can be flipped first. At distance four,
+one step complements the string and the other flips the unique
+agreeing bit, in either order.
+
+Every remaining vertex has at least two neighbours, so each
+component contains at least two vertices on either side. A pair
+on one side has ten neighbours in total before deletion and at
+least six afterwards. For six vertices on one side, let $r_y$ count
+how many are adjacent to $y$ on the opposite side before deletion.
+Then
+\[
+ \sum_y r_y=36,\qquad \sum_y r_y^2=36+4\binom{6}{2}=96.
+\]
+By Cauchy--Schwarz at least $36^2/96>13$ vertices are neighbours.
+At least ten survive. Thus each component contains at least ten
+vertices on each side, leaving room for only one component. Again
+the retained vectors span. Consequently at least five vertices
+are missing on one side if openness fails. Replacing $z$ by $-z$
+exchanges the sides since $t_{31-a}=-t_a$.
+\uses{prop:marked-lattice,lem:isolated,lem:span}
+\end{proof}
+
+\section{The rational census}\label{sec:census}\ReaderFocus{lem:unit-inversion}
+
+In both cases of Proposition~\ref{prop:five} we now have a list of
+sixteen labels $\ell$ and a rational number $M/H$ in lowest terms,
+with $H>0$. For a nonsquare take the labels $t^2$ and the fraction
+$s=A/B$. For a square take $t_a$ at the even vertices and the fraction
+$z=m/n$. In this second case we allow either sign during the search
+and retain $|z|$ at the end. Put $d_\ell=M-H\ell$. The differences
+between distinct labels are $S$-smooth. For signed labels this follows
+from their spacing, and for squared labels it follows by factoring
+the difference of squares.
+
+\begin{lemma}\label{lem:unit-inversion}\uses{prop:five}
+Partition the labels into two sets of eight. If at least five
+$d_\ell$ are $S$-smooth, some triple $u<v<w$ in one set recovers
+$M/H$ from a solution of the rational $S$-unit equation.
+\end{lemma}
+
+\begin{proof}
+Three of the five labels belong to the same set. For such a triple,
+\begin{equation}\label{eq:unit-ratio}
+ X=\frac{(w-v)d_u}{(w-u)d_v},\qquad
+ 1-X=\frac{(v-u)d_w}{(w-u)d_v}.
+\end{equation}
+Both numbers are $S$-units, that is, nonzero rationals supported
+at the primes in $S$ up to sign. Conversely write $X=x/y$ in lowest
+terms and set
+\begin{equation}\label{eq:unit-inverse}
+ D=x(w-u),\qquad E=y(w-v),\qquad
+ H'=D-E,\qquad M'=uH'+(v-u)D .
+\end{equation}
+Then $M'-uH'=(v-u)D$ and $M'-vH'=(v-u)E$. For the original
+fraction $D/E=d_u/d_v\ne1$, so $H'\ne0$ and $M'/H'=M/H$.
+\uses{eq:unit-ratio,eq:unit-inverse}
+\end{proof}
+
+The inversion also explains how to test additional labels before
+reducing the fraction. For any solution with $H'\ne0$ the first
+two differences in the proof are $S$-smooth and the third is
+$(w-u)(w-v)(x-y)$. Any common divisor of $M'$ and $H'$ divides
+the first difference, so cancellation preserves $S$-smoothness at
+every label.
+
+\begin{proposition}[Computer-assisted]\label{prop:census}\evidence{units}\ReaderCites{vKM}\uses{prop:five,lem:unit-inversion,lem:span}
+For $s\in U(\Q)$ the dyadic image is open outside
+\[
+ \{4,16,64,153,217,256\}.
+\]
+\end{proposition}
+
+\begin{proof}
+We give the enumeration, the test applied to each fraction and
+the independent check. The counts in Table~\ref{tab:unit-census}
+use both the exact $S$-unit count of von K\"anel and Matschke
+\cite[Theorem A]{vKM} and the two integer computations described
+below.
+
+\emph{Enumeration.}
+For our eleven primes the cited theorem gives $44\,641$ primitive
+positive triples $\alpha+\beta=\gamma$ with $\alpha\le\beta$ and
+all three entries $S$-smooth. We verify the defining conditions and
+distinctness for this many rows of the authors' table. This proves
+the input complete. Clearing denominators in $X+(1-X)=1$ and
+moving terms to make each entry positive gives such a triple after
+division by the common factor. Conversely each row supplies the six
+possibilities
+\[
+ \frac{\alpha}{\gamma},\quad \frac{\beta}{\gamma},\quad
+ \frac{\gamma}{\alpha},\quad \frac{\gamma}{\beta},\quad
+ -\frac{\alpha}{\beta},\quad -\frac{\beta}{\alpha}.
+\]
+Repeated values are allowed. Split the sorted labels in half and
+use all $2\binom{8}{3}=112$ triples within the halves. Thus
+\eqref{eq:unit-inverse} is applied $29\,998\,752$ times for each
+list of labels. Reject $M'H'=0$ and require two more $S$-smooth
+differences among the other thirteen. Reduce the fraction and
+discard squares in the nonsquare search. In the square search
+take the absolute value and discard odd integers through $31$.
+Remove duplicate fractions in each list.
+
+\emph{Transvections and transport.}
+For each candidate take all signed thresholds, including both
+parities for a rational square root. To find the isolated directions
+at $t_a$ use the integer
+\[
+ \begin{cases}
+ A-Bt_a^2 &\text{for a nonsquare},\\
+ m-nt_a   &\text{for a square}.
+ \end{cases}
+\]
+An odd prime divisor $p$ supplies this direction if
+$2p>31+|t_a|$, by Lemma~\ref{lem:isolated}. Divide out the primes
+in $S$ to detect whether any larger prime occurs. For nonsquares
+twelve isolated pairs already suffice by the proof of
+Proposition~\ref{prop:five}.
+
+Use the operators $N$ of Proposition~\ref{prop:transport} for the
+odd primes in $S$. For nonsquares omit $p\mid B$ and use every
+place above each remaining prime. For squares use the valuations
+of $m-nt_a$ in the sum of the $R_a$ terms. The common subtraction
+of the valuation of $n$ cancels since $\sum_a R_a=0$. The coefficient
+of $I+C$ still uses the valuation of $m/n$.
+
+Try each isolated $v_a$ with an isolated neighbour or with
+$B_0(v_a,Nv_a)=1$ for some $N$. Starting from its span, adjoin
+the images of basis vectors under the selected operators and all
+isolated vectors pairing nontrivially with a basis vector. Repeat
+until the space stops growing or has dimension twelve. Linearity
+makes a basis sufficient for both tests. Reaching twelve for one
+starting vector proves openness by Lemma~\ref{lem:span}.
+
+\emph{Independent computation.}
+The first implementation eliminates vectors in the coordinates
+$(B_0(\xi,v_a))_a$, which determine $\xi$ since the $v_a$ span and
+$B_0$ is perfect. A second implementation uses the two quadratic
+graphs of Proposition~\ref{prop:marked-lattice} and counts coincident
+residues directly. It tests the span even in the twelve-pair case.
+It also reconstructs the candidate lists independently. It takes
+alternate entries of the sorted list for each half and uses odd
+vertices in the square case, which exchanges $z$ and $-z$.
+For each triple it assigns the permutations of
+$(\alpha,\beta,-\gamma)$ up to common scaling to
+\[
+ ((v-w)d_u,\ (w-u)d_v,\ (u-v)d_w)
+\]
+and solves for the fraction using the first and last entries.
+The entries sum to zero, and moving the term of opposite sign
+shows that these permutations exhaust the possibilities.
+
+Both computations use exact integers with overflow checks. They
+give identical sorted candidate lists and identical residual
+fractions. The square row of Table~\ref{tab:unit-census} records
+roots, so its four surviving entries give $4,16,64,256$ on the
+parameter line.
+\uses{prop:five,lem:unit-inversion,eq:unit-inverse,lem:isolated,prop:transport,lem:span,prop:marked-lattice}
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Fraction & Candidates & Largest height & Full span & Remaining \\
+\midrule
+$s$ nonsquare & $589\,487$ & $1\,694\,355\,187$ & $589\,485$ & $153,217$ \\
+$|z|$ for $s=z^2$ & $673\,289$ & $22\,170\,447$ & $673\,285$ & $2,4,8,16$ \\
+\bottomrule
+\end{tabular}
+\caption{The two lists and the span test. Height is the larger of
+the absolute numerator and positive denominator in lowest terms.
+The displayed maxima are outputs of the enumeration.}
+\label{tab:unit-census}
+\end{table}
+
+The test leaves two nonsquares for different reasons. At $153$
+the largest span has dimension ten. At $217$ no odd prime isolates
+a direction. Neither outcome by itself implies a splitting.

@@ -1,0 +1,78 @@
+\section{The classification and its Hodge consequence}\label{sec:conclusion}\ReaderPartOf{thm:rational-image}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rational-image}]
+Proposition~\ref{prop:five} forces five smooth differences for any
+failure of openness. Lemma~\ref{lem:unit-inversion} and
+Proposition~\ref{prop:census} reduce the possibilities to six
+values. Proposition~\ref{prop:last-two} removes $153$ and $217$.
+Proposition~\ref{prop:elliptic} accounts for the other four.
+Restriction to a finite extension replaces the compact image by
+a closed subgroup of finite index, which is open in that image.
+\proves{thm:rational-image}\uses{prop:five,lem:unit-inversion,prop:census,prop:last-two,prop:elliptic}
+\end{proof}
+
+The theorem already rules out, at every other rational parameter,
+a proper nonzero summand cut out by an algebraic correspondence
+over a number field. To pass to arbitrary rational Hodge substructures
+we specify the additional comparison input.
+
+Write $H_s=H^3(X_s(\C),\Q)$. Following Long~\cite[Theorem~1]{Long},
+let $W_s$ be the largest rational Hodge substructure of $H_s(1)$
+of types $(1,0)$ and $(0,1)$. Long asks how to realize this part
+by an abelian variety over the ground field. Here we ask at which
+parameters it is nonzero. We can test this directly on the line
+of holomorphic three-forms.
+
+\begin{corollary}[Conditional on the fixed line test]\label{cor:hodge}\uses{thm:rational-image,prop:elliptic}\ReaderCites{OAI,Long,Del}
+Assume the comparison theorem of \cite[Corollary~7.2]{OAI}.
+For $s\in U(\Q)$, $H_s$ is simple exactly when
+$s\notin\{4,16,64,256\}$. Equivalently, $W_s\ne0$ exactly at
+these four parameters.
+\end{corollary}
+\begin{proof}
+The elliptic planes in Proposition~\ref{prop:elliptic} give the
+assertions at the four parameters without comparison input.
+Elsewhere every nonzero integral Betti row spans the dual over
+$\Q_2$ under Galois after every finite extension, by openness
+and irreducibility of the standard representation. Full smooth
+projective cohomology is among the systems of \cite[Section~8.1]{OAI}.
+The fixed line test says that no such row annihilates the inverse
+comparison image of a nonzero algebraic de Rham vector. Take an
+algebraic generator of $F^3$. Its image spans the $(3,0)$ line.
+In any nontrivial rational Hodge splitting just one summand contains
+this line, so a nonzero integral row killing that summand would
+contradict the test. Polarizability~\cite[2.2.6 and 4.2.3]{Del} splits every substructure.
+Finally $H_s(1)$ itself has a $(2,-1)$ part, so simplicity forces
+$W_s=0$.
+\uses{thm:rational-image,prop:elliptic,prop:model}
+\end{proof}
+
+The arithmetic distinction is visible already at $217$. There
+is no isolated odd threshold there, yet several collisions together
+force an open image. At the four repeated coefficients it is a
+surface, rather than a shortage of primes, that forces a splitting.
+For parameters of higher degree the local criterion still makes
+sense. The remaining question is how to replace the single rational
+unit table when the field of the parameter varies.
+
+\appendix
+\section{Provenance}\label{sec:provenance}
+The pencil and the vanishing-cycle calculation grew out of the
+author's \emph{The Picard--Fuchs Order of the Two-Dimensional Sunset
+Pencil} and \emph{Integral Monodromy of the Two-Dimensional Sunset
+Pencil}. The working-notes chapters \emph{Independent Sunset Fibres}
+and \emph{Uncut Sunset Periods} studied individual specializations
+and their periods. The present treatment computes the intersection
+scale directly at the first threshold and gives the local and
+global arguments for the rational classification here.
+
+\section{Computational evidence}\label{sec:evidence}
+The census in Proposition~\ref{prop:census} and the two ranks in
+Proposition~\ref{prop:last-two} use exact integer and binary
+calculations. Two implementations reconstruct and filter the
+candidates. The argument imports the unit count of \cite{vKM}
+and trusts the programs and their toolchain. No proof assistant
+is required. See \href{verification/README.md}{the verification guide}
+and run \texttt{bash verification/check.sh} from the paper directory.
+The SHA-256 digest of the evidence manifest is
+\par\noindent{\scriptsize\ttfamily\EvidenceHash}.

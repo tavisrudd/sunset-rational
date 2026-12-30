@@ -1,0 +1,12 @@
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"STIX Two Text",serif}
+main{max-width:32rem;margin:auto;padding:.6em}
+h1{font-size:1.25em;margin:0}
+body.embed h1{display:none}
+#signs{display:grid;grid-template-columns:repeat(5,1fr) 2em;gap:.2em;align-items:center;text-align:center}
+button{font:inherit;color:var(--ink);background:transparent;padding:.4em .15em;border:1px solid var(--rule);cursor:pointer}
+button:hover,button:focus-visible{outline:2px solid var(--blue)}
+.different{color:var(--rust);border-bottom:3px double}
+a,output{color:var(--blue)}
+output{display:block;margin:1em 0;min-height:3em}
+p button{margin:.1em;padding:.4em}
+body.embed{--wash:color-mix(in srgb,var(--paper),var(--ink) 3%);background:var(--wash)}

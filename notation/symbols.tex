@@ -1,0 +1,488 @@
+\ReaderSymbol{sec:intro}{s}{Momentum squared}{Rational parameter}{The value of the pencil on the chosen fibre.}{}{sec:intro}
+\ReaderSymbol{sec:intro}{U}{Smooth base}{Open affine curve}{Delete zero and the squares of the positive odd integers through 31.}{}{sec:intro}
+\ReaderSymbol{sec:intro}{X_s}{Resolved fibre}{Smooth projective threefold}{The small resolution of the compactified torus equation.}{}{sec:intro}
+\ReaderSymbol{sec:intro}{V_s}{Dyadic representation}{Dimension twelve over $\Q_2$}{Third étale cohomology of the geometric fibre.}{}{sec:intro}
+\ReaderSymbol{sec:intro}{a_i}{Squared mass}{$4^i$}{The coefficient of the corresponding projective coordinate.}{}{sec:intro}
+\ReaderSymbol{sec:intro}{x_i}{Torus coordinate}{Nonzero up to common scaling}{One of five homogeneous coordinates.}{}{sec:intro}
+\ReaderSymbol{sec:intro}{i}{Edge index}{$0$ through $4$}{Edge numbering starts at zero.}{}{sec:intro}
+\ReaderSymbol{sec:intro}{z}{Signed parameter}{$z^2=s$}{A chosen square root of the momentum squared.}{}{sec:intro}
+\ReaderSymbol{sec:intro}{t_a}{Signed threshold}{Odd integer}{The sum of masses with signs specified by the label.}{}{sec:intro}
+\ReaderSymbol{sec:intro}{a}{Sign label}{Integer from 0 through 31}{A set bit reverses the corresponding sign.}{}{sec:intro}
+% The common resolution
+\ReaderSymbol{sec:geometry}{s}{Pencil parameter}{Unit on the parameter base}
+  {The right side of the torus equation. In this section the coefficients may vary too.}{}{eq:pencil}
+\ReaderSymbol{sec:geometry}{a_i}{Squared mass}{Unit, $0\le i\le4$}
+  {Coefficient of $x_i$. A permutation of the coordinates permutes the coefficients with them.}{}{eq:chart}
+\ReaderAlias{sec:geometry}{a_i}{a_j}
+\ReaderAlias{sec:geometry}{a_i}{a_0}
+\ReaderAlias{sec:geometry}{a_i}{a_1}
+\ReaderSymbol{sec:geometry}{i}{Coordinate index}{Integer from zero through four}
+  {Index in the chosen order of the five torus coordinates.}{}{sec:geometry}
+\ReaderSymbol{sec:geometry}{x_i}{Projective torus coordinate}{Nonzero coordinate up to common scaling}
+  {The ratios of the five coordinates give the affine charts of the compactification.}{}{eq:pencil}
+\ReaderAlias{sec:geometry}{x_i}{x_j}
+\ReaderAlias{sec:geometry}{x_i}{x_{j-1}}
+\ReaderSymbol{sec:geometry}{j}{Ratio index}{Integer from one through four}
+  {The index of a consecutive ratio in a chosen chart.}{}{eq:chart}
+\ReaderSymbol{sec:geometry}{u_j}{Consecutive ratio}{Affine coordinate}
+  {The quotient $x_j/x_{j-1}$ in the chosen ordering. Its vanishing gives a boundary divisor.}{}{eq:chart}
+\ReaderAlias{sec:geometry}{u_j}{u_1}
+\ReaderAlias{sec:geometry}{u_j}{u_2}
+\ReaderAlias{sec:geometry}{u_j}{u_3}
+\ReaderAlias{sec:geometry}{u_j}{u_4}
+\ReaderAlias{sec:geometry}{u_j}{u_{r-1}}
+\ReaderAlias{sec:geometry}{u_j}{u_{l+1}}
+\ReaderSymbol{sec:geometry}{F}{Initial factor}{Polynomial in four ratios}
+  {The first sum of the pencil divided by the first torus coordinate in the chosen order.}{}{eq:chart}
+\ReaderSymbol{sec:geometry}{G}{Final factor}{Polynomial in four ratios}
+  {The sum of the reciprocals multiplied by the last torus coordinate in the chosen order.}{}{eq:chart}
+\ReaderSymbol{sec:geometry}{X_s}{Resolved hypersurface}{Projective threefold with variable coefficients}
+  {Blow up the ten specified surfaces in the closure. Away from the signed squares this gives a smooth fibre.}{}{prop:model}
+\ReaderUse{sec:geometry}{sec:intro}{V_s}
+\ReaderSymbol{sec:geometry}{\epsilon_i}{Root sign}{Either $1$ or $-1$}
+  {The simultaneous reversal of all five signs represents the same projective critical point.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{b_i}{Signed mass}{Nonzero square root of $a_i$}
+  {The chosen root $\epsilon_i\sqrt{a_i}$ at a torus critical point.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{h_i}{Coordinate increment}{Infinitesimal scalar}
+  {The displacement of $x_i$ relative to its critical value. The common scaling direction disappears in projective coordinates.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{r}{First vanishing ratio index}{Integer from one through four}
+  {The smallest index of a ratio vanishing at the boundary point.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{l}{Last vanishing ratio index}{Integer from one through four}
+  {The largest index of a ratio vanishing at the boundary point.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{f}{First node coordinate}{Local function}
+  {The factor $F$ near a boundary node.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{g}{Second node coordinate}{Local function}
+  {The factor $G$ divided by the unit $s u_1u_4$ near a boundary node.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{y}{Third node coordinate}{Local function}
+  {The ratio $u_2$ near a boundary node. The chosen centre is cut out by $f=y=0$.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{w}{Fourth node coordinate}{Local function}
+  {The ratio $u_3$ in the equation $fg=yw$.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{h}{First blowup coordinate}{Local function}
+  {The affine coordinate $y/f$ on one chart of the small resolution.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{k}{Second blowup coordinate}{Local function}
+  {The affine coordinate $f/y$ on the other chart of the small resolution.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{h^{2,1}}{Middle Hodge number}{Dimension over the complex numbers}
+  {The dimension of the $(2,1)$ part of the third cohomology of a smooth complex fibre.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{h^{3,0}}{Top Hodge number}{Dimension over the complex numbers}
+  {The dimension of the space of holomorphic three-forms on the small resolution.}{}{prop:model}
+\ReaderSymbol{sec:geometry}{du_j}{Ratio differential}{One-form}
+  {The differential of the $j$-th ratio. Dividing it by that ratio gives the logarithmic differential.}{}{prop:model}
+
+% Elliptic cylinder
+\ReaderUse{sec:elliptic}{sec:intro}{s}
+\ReaderUse{sec:elliptic}{sec:intro}{V_s}
+\ReaderUse{sec:elliptic}{sec:intro}{X_s}
+\ReaderUse{sec:elliptic}{sec:intro}{x_i}
+\ReaderUse{sec:elliptic}{sec:intro}{i}
+\ReaderSymbol{sec:elliptic}{E}{Residual elliptic curve}{Smooth plane cubic over $\Q$}
+  {The four coefficients left after a repeated pair cancels define this curve. A coordinate vertex serves as origin.}{}{eq:equal-curve}
+\ReaderSymbol{sec:elliptic}{E^\circ}{Open cubic}{Elliptic curve with six points deleted}
+  {The points with $uvw(u+v+w)\ne0$, over which the ruled surface is a product.}{}{prop:elliptic}
+\ReaderSymbol{sec:elliptic}{c}{Homogeneous parameter tuple}{Six rational entries}
+  {The five squared masses followed by $s$, in the original order.}{}{prop:elliptic}
+\ReaderAlias{sec:elliptic}{c}{c_j}
+\ReaderSymbol{sec:elliptic}{Y_j}{Homogeneous coordinate}{One of six projective coordinates}
+  {The coordinates sum to zero. They can be permuted together with their coefficients on the open set where none vanishes.}{}{prop:elliptic}
+\ReaderAlias{sec:elliptic}{Y_j}{Y_1}
+\ReaderAlias{sec:elliptic}{Y_j}{Y_2}
+\ReaderAlias{sec:elliptic}{Y_j}{Y_3}
+\ReaderAlias{sec:elliptic}{Y_j}{Y_4}
+\ReaderAlias{sec:elliptic}{Y_j}{Y_5}
+\ReaderAlias{sec:elliptic}{Y_j}{Y_6}
+\ReaderAlias{sec:elliptic}{Y_j}{Y_{i+1}}
+\ReaderAlias{sec:elliptic}{Y_j}{Y_{j+1}}
+\ReaderSymbol{sec:elliptic}{j}{Homogeneous index}{Integer from one through six}
+  {Runs over the six entries or the specified subset in a coordinate chart.}{}{prop:elliptic}
+\ReaderSymbol{sec:elliptic}{d}{Repeated coefficient}{One of $4,16,64,256$}
+  {The value moved into both initial positions of the symmetric presentation.}{}{prop:elliptic}
+\ReaderSymbol{sec:elliptic}{b_1}{Residual coefficient}{One of four distinct positive rational numbers}
+  {An entry of the ordered list $b_1,b_2,b_3,b_4$ left after removing the repeated pair.}{}{eq:equal-curve}
+\ReaderAlias{sec:elliptic}{b_1}{b_2}
+\ReaderAlias{sec:elliptic}{b_1}{b_3}
+\ReaderAlias{sec:elliptic}{b_1}{b_4}
+\ReaderSymbol{sec:elliptic}{X'}{Permuted resolution}{Smooth projective threefold}
+  {The small resolution constructed after moving the repeated pair to the first two positions.}{}{prop:elliptic}
+\ReaderSymbol{sec:elliptic}{u}{First cubic coordinate}{Projective coordinate on the plane}
+  {The coordinate inherited from $Y_3$.}{}{eq:equal-curve}
+\ReaderSymbol{sec:elliptic}{v}{Second cubic coordinate}{Projective coordinate on the plane}
+  {The coordinate inherited from $Y_4$.}{}{eq:equal-curve}
+\ReaderSymbol{sec:elliptic}{w}{Third cubic coordinate}{Projective coordinate on the plane}
+  {The coordinate inherited from $Y_5$.}{}{eq:equal-curve}
+\ReaderSymbol{sec:elliptic}{u_j}{Consecutive ratio}{Affine chart coordinate}
+  {The quotient $Y_j/Y_{j+1}$ in one of the two orders used to see the ends of the ruling.}{}{eq:chart}
+\ReaderAlias{sec:elliptic}{u_j}{u_2}
+\ReaderAlias{sec:elliptic}{u_j}{u_3}
+\ReaderSymbol{sec:elliptic}{H^1}{First cohomology}{Degree-one cohomology of the elliptic curve}
+  {The source of the cylinder map. Its twist by $(-1)$ contributes to the third cohomology of the threefold.}{}{prop:elliptic}
+\ReaderSymbol{sec:elliptic}{H^3}{Middle cohomology}{Degree-three cohomology}
+  {The twelve-dimensional middle cohomology of the resolved threefold, with its alternating cup product.}{}{prop:elliptic}
+\ReaderSymbol{sec:lattice}{q_i}{Normalized coefficient}{Nonzero complex number}{The squared mass divided by momentum squared.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{y_i}{Inverted coordinate}{Projective torus}{Reciprocal of the original coordinate.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{\delta}{Positive cycle}{Three-sphere}{The real cycle shrinking at the aligned threshold.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{T_i}{Coordinate turn}{Integral monodromy}{Turn the normalized coefficient once counterclockwise.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{\delta_b}{Translated cycle}{Integral homology}{Apply the five coordinate turns with the indicated exponents.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{b}{Winding vector}{Five integers}{The winding numbers of the coordinate loops. In a binary label each entry is zero or one.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{J}{Intersection form}{Alternating}{Pairing on middle homology modulo torsion.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{L}{Translate lattice}{Rank twelve over $\Z_2$}{Span of translates of the positive cycle.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{J_0}{Halved pairing}{Perfect on $L$}{The intersection form divided by two.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{V}{Reduced space}{Dimension twelve over $\F_2$}{The translate lattice modulo twice itself.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{B_0}{Reduced pairing}{Alternating}{Reduction of the halved intersection form.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{v_a}{Labelled vector}{Element of $V$}{Reduction of the translate with the label's binary exponents.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{p_x}{Quadratic coordinates}{Six entries}{The constant, linear and quadratic coordinates of an even string.}{}{sec:lattice}
+\ReaderSymbol{sec:period}{P}{Positive period}{Real analytic function}{The integral of the residue on the positive sphere.}{}{sec:period}
+\ReaderSymbol{sec:period}{h_i}{Mellin variable}{Complex variable}{After removing poles retain only terms of degree at most one in each variable.}{}{sec:period}
+\ReaderSymbol{sec:period}{H}{Total Mellin variable}{Sum of the five variables}{The argument in the denominator of the Mellin transform.}{}{sec:period}
+\ReaderSymbol{sec:period}{\theta_i}{Euler operator}{Logarithmic derivative}{Differentiate in the corresponding coefficient and multiply by it.}{}{sec:period}
+\ReaderSymbol{sec:period}{\theta}{Total Euler operator}{Sum of derivatives}{Generator of simultaneous scaling.}{}{sec:period}
+\ReaderSymbol{sec:period}{\mathcal A}{Jet algebra}{Dimension 32}{The quotient by the squares of the five variables.}{}{sec:period}
+\ReaderSymbol{sec:period}{Y}{Logarithmic series}{Jet-valued solution}{The coefficient functions encode the local solutions.}{}{sec:period}
+\ReaderSymbol{sec:scale}{P_b}{Continued period}{Complex function}{Period after the coordinate turns.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{p_i}{Normalized mass}{Positive real number}{The five entries sum to one.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{d}{Mass product}{Positive real number}{Determinant of the quadratic form at the aligned point.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{W_k}{Level weight}{Sum of squared probabilities}{The multinomial contribution at total degree $k$.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{\chi}{Intersection polynomial}{Integer valued}{Up to a common sign this measures the intersection with the original sphere.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{E}{Even strings}{Dimension four}{The binary vectors of even weight.}{}{sec:scale}
+\ReaderSymbol{sec:local}{K}{Field of the chosen root}{Rational or quadratic}{The number field generated by the chosen square root.}{}{sec:local}
+\ReaderSymbol{sec:local}{R_a}{Reduced shear}{Rank-one endomorphism}{Pair against the labelled vector and multiply by that vector.}{}{sec:local}
+\ReaderSymbol{sec:local}{C}{Complement}{Involution on the reduced lattice}{Toggles all five bits of each label.}{}{sec:local}
+\ReaderSymbol{sec:local}{N}{Divided action}{Endomorphism modulo two}{Subtract the identity from the transporter, divide by two on the translate lattice and reduce.}{}{sec:local}
+\ReaderSymbol{sec:local}{g}{Galois element}{Action on the translate lattice}{The inertia elements and transporters used here act trivially modulo two.}{}{sec:local}
+\ReaderSymbol{sec:local}{\nu}{Normalized valuation}{Integer valued}{The valuation of a local uniformizer is one.}{}{sec:local}
+\ReaderSymbol{sec:local}{p}{Rational prime}{Odd prime}{The residue characteristic at the selected place.}{}{sec:local}
+\ReaderSymbol{sec:local}{e}{Contact order}{Positive integer}{The valuation of the difference from an isolated threshold.}{}{sec:local}
+\ReaderSymbol{sec:local}{M}{Integral shear operator}{Rank one}{The geometric meridian minus the identity divided by two.}{}{sec:local}
+\ReaderSymbol{sec:local}{t_a}{Signed threshold}{Odd integer}{The signed sum selected by the bits of the label.}{}{sec:local}
+\ReaderSymbol{sec:local}{v_a}{Reduced direction}{Element of $V$}{The marked vanishing cycle modulo twice the translate lattice.}{}{sec:local}
+\ReaderSymbol{sec:local}{L}{Translate lattice}{Free module of rank twelve}{The dyadic span of the coordinate translates of the vanishing sphere.}{}{sec:local}
+\ReaderSymbol{sec:local}{V}{Reduced lattice}{Twelve-dimensional binary space}{The quotient of the translate lattice by twice itself.}{}{sec:local}
+\ReaderSymbol{sec:local}{B_0}{Reduced pairing}{Alternating form}{Reduction of the halved intersection form.}{}{sec:local}
+\ReaderSymbol{sec:local}{J_0}{Integral pairing}{Perfect on $L$}{Half the intersection form.}{}{sec:local}
+% Five smooth differences
+\ReaderSymbol{sec:reduction}{S}{Small primes}{Set of eleven primes}
+  {The rational primes at most $31$. A nonzero integer is $S$-smooth if all its prime factors lie in this set.}{}{sec:reduction}
+\ReaderSymbol{sec:reduction}{s}{Pencil parameter}{Rational number}
+  {A nonzero rational number outside the sixteen odd squares through $31^2$.}{}{thm:rational-image}
+\ReaderSymbol{sec:reduction}{A}{Numerator of the parameter}{Nonzero integer}
+  {The signed numerator of $s=A/B$ in lowest terms.}{}{sec:reduction}
+\ReaderSymbol{sec:reduction}{B}{Denominator of the parameter}{Positive integer}
+  {The denominator of $s=A/B$ in lowest terms.}{}{sec:reduction}
+\ReaderSymbol{sec:reduction}{z}{Square root}{Algebraic number}
+  {A choice of root of $z^2=s$. Both choices are available when the root is rational.}{}{sec:reduction}
+\ReaderSymbol{sec:reduction}{m}{Root numerator}{Nonzero integer}
+  {The signed numerator of a rational square root $z=m/n$ in lowest terms.}{}{sec:reduction}
+\ReaderSymbol{sec:reduction}{n}{Root denominator}{Positive integer}
+  {The denominator of a rational square root $z=m/n$ in lowest terms.}{}{sec:reduction}
+\ReaderSymbol{sec:reduction}{a}{Vertex}{Five-bit string}
+  {The integer from $0$ to $31$ encoding the five signs. Its parity here is the parity of its Hamming weight.}{}{sec:reduction}
+\ReaderSymbol{sec:reduction}{t_a}{Signed threshold}{Odd integer}
+  {The signed sum $31-2a$ attached to vertex $a$.}{}{sec:reduction}
+\ReaderSymbol{sec:reduction}{t}{Positive threshold root}{Odd integer from $1$ to $31$}
+  {The two signs above $t^2$ correspond to complementary vertices.}{}{prop:five}
+\ReaderSymbol{sec:reduction}{V}{Reduced lattice}{Twelve-dimensional space over the two-element field}
+  {The translate lattice modulo twice itself.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:reduction}{x}{Even string}{Vector of even Hamming weight}
+  {Indexes a vector in each of the two six-dimensional spaces.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:reduction}{q}{Quadratic form}{Function on even strings}
+  {Half the Hamming weight reduced modulo two. Its polar form is nondegenerate.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:reduction}{p_x}{Quadratic graph vector}{Vector in a six-dimensional space}
+  {The vector $(1,x,q(x))$ indexed by the even string $x$.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:reduction}{f}{Restricted functional}{Function with values in the two-element field}
+  {A nonzero linear form evaluated on the quadratic graph vectors.}{}{prop:five}
+\ReaderSymbol{sec:reduction}{h}{Translation}{Even string}
+  {The difference of the two summation indices in the square of the signed sum.}{}{prop:five}
+\ReaderSymbol{sec:reduction}{p}{Isolating prime}{Rational prime above $31$}
+{A prime dividing the difference at a retained vertex in the proof of the five-difference bound.}{}{sec:reduction}
+\ReaderSymbol{sec:reduction}{y}{Opposite vertex}{Five-bit string}
+  {Runs over the full parity class opposite the six chosen vertices.}{}{prop:five}
+\ReaderSymbol{sec:reduction}{r_y}{Incidence multiplicity}{Integer from $0$ to $6$}
+  {The number of the six vertices adjacent to $y$ before any deletions.}{}{prop:five}
+\ReaderSymbol{sec:reduction}{t_{31-a}}{Complementary signed threshold}{Odd integer}
+  {The threshold $-t_a$ on the opposite parity class.}{}{prop:five}
+
+% The rational census
+\ReaderUse{sec:census}{sec:reduction}{S}
+\ReaderUse{sec:census}{sec:reduction}{s}
+\ReaderUse{sec:census}{sec:reduction}{A}
+\ReaderUse{sec:census}{sec:reduction}{B}
+\ReaderUse{sec:census}{sec:reduction}{z}
+\ReaderUse{sec:census}{sec:reduction}{m}
+\ReaderUse{sec:census}{sec:reduction}{n}
+\ReaderUse{sec:census}{sec:reduction}{t}
+\ReaderUse{sec:census}{sec:reduction}{t_a}
+\ReaderUse{sec:census}{sec:reduction}{a}
+\ReaderSymbol{sec:census}{\ell}{Label}{Integer}
+  {A squared threshold for nonsquares, or a signed threshold of a fixed parity class for squares.}{}{sec:census}
+\ReaderSymbol{sec:census}{M}{Numerator under consideration}{Nonzero integer}
+  {The numerator of the parameter in the nonsquare case or of a chosen root in the square case.}{}{sec:census}
+\ReaderSymbol{sec:census}{H}{Denominator under consideration}{Positive integer}
+  {The denominator paired with $M$, with no common prime factor.}{}{sec:census}
+\ReaderSymbol{sec:census}{d_\ell}{Label difference}{Nonzero integer}
+  {The difference $M-H\ell$ at the label $\ell$.}{}{sec:census}
+\ReaderSymbol{sec:census}{u}{First label}{Integer}
+  {The least of the three labels in a single set of eight.}{}{lem:unit-inversion}
+\ReaderSymbol{sec:census}{v}{Middle label}{Integer}
+  {The middle of the three labels in a single set of eight.}{}{lem:unit-inversion}
+\ReaderSymbol{sec:census}{w}{Last label}{Integer}
+  {The greatest of the three labels in a single set of eight.}{}{lem:unit-inversion}
+\ReaderSymbol{sec:census}{X}{Unit ratio}{Rational number outside $\{0,1\}$}
+  {The ratio $(w-v)d_u/((w-u)d_v)$. Both $X$ and $1-X$ are $S$-units for three smooth differences.}{}{eq:unit-ratio}
+\ReaderSymbol{sec:census}{x}{Unit numerator}{Nonzero integer}
+  {The numerator in a reduced expression $X=x/y$.}{}{eq:unit-inverse}
+\ReaderSymbol{sec:census}{y}{Unit denominator}{Nonzero integer}
+  {The denominator in a reduced expression $X=x/y$.}{}{eq:unit-inverse}
+\ReaderSymbol{sec:census}{D}{First scaled difference}{Integer}
+  {The number $x(w-u)$ used with $E$ to recover the fraction.}{}{eq:unit-inverse}
+\ReaderSymbol{sec:census}{E}{Second scaled difference}{Integer}
+  {The number $y(w-v)$ used with $D$ to recover the fraction.}{}{eq:unit-inverse}
+\ReaderSymbol{sec:census}{H'}{Unreduced denominator}{Integer}
+  {The difference $D-E$. A zero value is discarded.}{}{eq:unit-inverse}
+\ReaderSymbol{sec:census}{M'}{Unreduced numerator}{Integer}
+  {The number $uH'+(v-u)D$ before cancellation of common factors.}{}{eq:unit-inverse}
+\ReaderSymbol{sec:census}{\alpha}{Smaller summand}{Positive integer}
+  {The smaller or equal summand of a primitive $S$-smooth triple.}{}{prop:census}
+\ReaderSymbol{sec:census}{\beta}{Larger summand}{Positive integer}
+  {The larger or equal summand of the primitive triple, coprime to $\alpha$.}{}{prop:census}
+\ReaderSymbol{sec:census}{\gamma}{Sum of the triple}{Positive integer}
+  {The $S$-smooth sum $\alpha+\beta$.}{}{prop:census}
+\ReaderSymbol{sec:census}{p}{Prime in the local tests}{Odd rational prime}
+  {Isolation uses all odd prime divisors of the attached integer. Transport uses odd primes through $31$.}{}{prop:census}
+\ReaderSymbol{sec:census}{N}{Transport operator}{Endomorphism over the two-element field}
+  {The divided difference of a chosen inertia action, reduced modulo two.}{}{prop:transport}
+\ReaderSymbol{sec:census}{R_a}{Rank-one operator}{Endomorphism of the reduced lattice}
+  {Pairs a vector with the direction at $t_a$ and multiplies that direction by the result.}{}{prop:transport}
+\ReaderSymbol{sec:census}{I}{Identity}{Endomorphism of the reduced lattice}
+  {The identity term in the contribution from zero.}{}{prop:transport}
+\ReaderSymbol{sec:census}{C}{Complement}{Involution of the reduced lattice}
+  {Exchanges the directions indexed by complementary five-bit strings.}{}{prop:transport}
+\ReaderSymbol{sec:census}{v_a}{Reduced direction}{Vector in the reduced lattice}
+  {The direction attached to signed threshold $t_a$.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:census}{B_0}{Reduced alternating form}{Perfect pairing}
+  {The intersection form on the translate lattice divided by two and reduced modulo two.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:census}{\xi}{Vector being tested}{Element of the reduced lattice}
+  {The first implementation stores its thirty-two pairings with the reduced directions.}{}{prop:census}
+\ReaderSymbol{sec:census}{d_u}{First label difference}{Nonzero integer}
+  {The difference $M-Hu$ at the least label of the triple.}{}{lem:unit-inversion}
+\ReaderSymbol{sec:census}{d_v}{Middle label difference}{Nonzero integer}
+  {The difference $M-Hv$ at the middle label of the triple.}{}{lem:unit-inversion}
+\ReaderSymbol{sec:census}{d_w}{Last label difference}{Nonzero integer}
+  {The difference $M-Hw$ at the greatest label of the triple.}{}{lem:unit-inversion}
+\ReaderSymbol{sec:census}{U}{Smooth parameter locus}{Open subset of the affine line}
+  {Remove zero and the odd squares through $31^2$.}{}{sec:intro}
+\ReaderSymbol{sec:census}{\Q}{Rational numbers}{Field}
+  {The base field of the rational classification.}{}{thm:rational-image}
+% Reader notation for the two residual fibres.
+\ReaderSymbol{sec:last}{N_{89}}
+  {Frobenius operator at 89}{Endomorphism of $V$}
+  {The sum of $R_a$ over indices for which $8-t_a$ is a nonsquare modulo $89$. Its associated Frobenius acts as $I+2N_{89}$ on $L/4L$.}
+  {}
+  {eq:frobenius-153}
+\ReaderSymbol{sec:last}{D_v}
+  {Rank-one endomorphism}{Endomorphism of $L\otimes\Q_2$}
+  {The map $x\mapsto J(x,v)v$ used to write a transvection on the middle cohomology.}
+  {}
+  {prop:last-two}
+\ReaderSymbol{sec:last}{\mu}
+  {Similitude multiplier}{Unit in $\Z_2$}
+  {The scalar by which a Galois element multiplies the alternating pairing $J$.}
+  {}
+  {prop:last-two}
+\ReaderSymbol{sec:last}{\chi}
+  {Cyclotomic exponent}{Unit in $\Z_2$}
+{The exponent giving the Galois action on a geometric meridian up to geometric conjugacy.}
+  {}
+  {prop:last-two}
+\ReaderSymbol{sec:last}{\lambda}
+  {Vanishing-vector scalar}{Unit in $\Z_2$}
+{The unit carrying $w$ to $gv$, so $gv=\lambda w$ and $\lambda^2=\mu\chi$.}
+  {}
+  {prop:last-two}
+\ReaderSymbol{sec:last}{H}
+  {Inertia subgroup at 217}{Closed subgroup of a symplectic group}
+  {The subgroup generated by the chosen inertia elements over odd primes through $31$.}
+  {}
+  {prop:last-two}
+\ReaderSymbol{sec:last}{\mathfrak h}
+  {Inertia Lie algebra}{Lie subalgebra of $\mathfrak{sp}_{12}(\Q_2)$}
+  {The Lie algebra of $H$, shown to have dimension at least $73$.}
+  {}
+  {prop:last-two}
+\ReaderSymbol{sec:last}{\mathfrak h_L}
+  {Integral inertia Lie algebra}{Saturated $\Z_2$-lattice}
+  {The intersection of $\mathfrak h$ with $\operatorname{End}_{\Z_2}(L)$.}
+  {}
+  {prop:last-two}
+\ReaderSymbol{sec:last}{N}
+  {Reduced inertia operator}{Endomorphism of $V$}
+{At $217$ this is the reduction of $(g-I)/2$ modulo two for a chosen inertia element $g$.}
+  {}
+{sec:last}
+\ReaderUse{sec:last}{sec:reduction}{s}
+\ReaderUse{sec:last}{sec:reduction}{z}
+\ReaderUse{sec:last}{sec:reduction}{t_a}
+\ReaderUse{sec:last}{sec:reduction}{V}
+\ReaderSymbol{sec:conclusion}{H_s}{Betti cohomology}{Rational Hodge structure}{Full degree-three cohomology of the resolved fibre.}{}{sec:conclusion}
+\ReaderSymbol{sec:conclusion}{W_s}{Effective part}{Weight one}{Largest substructure of the Tate twist with the two effective types.}{}{sec:conclusion}
+\ReaderSymbol{sec:conclusion}{s}{Parameter}{Smooth rational value}{Momentum squared.}{}{sec:conclusion}
+\ReaderSymbol{sec:conclusion}{F^3}{Top filtration step}{Line}{The one-dimensional step of the Hodge filtration.}{}{sec:conclusion}
+
+% Arithmetic and cohomology
+\ReaderSymbol{sec:intro}{\Q_2}{Dyadic field}{Field of characteristic zero}{The completion of the rationals for the two-adic valuation. It is the coefficient field of the Galois representation.}{}{thm:rational-image}
+\ReaderSymbol{sec:intro}{\GSp_{12}}{Symplectic similitudes}{Algebraic group}{The invertible linear maps in dimension twelve preserving a fixed nondegenerate alternating form up to a scalar.}{}{thm:rational-image}
+\ReaderSymbol{sec:intro}{H^3_{\mathrm{\acute et}}}{Third étale cohomology}{Dyadic vector space}{The cohomology of the geometric threefold in degree three, with the Galois action on the fibre.}{}{thm:rational-image}
+\ReaderSymbol{sec:intro}{X_{s,\overline{\Q}}}{Geometric fibre}{Threefold over an algebraic closure}{The base change of the smooth resolved fibre to an algebraic closure of the rationals.}{}{thm:rational-image}
+\ReaderUse{sec:intro}{sec:census}{\Q}
+\ReaderUse{paper-start}{sec:intro}{\Q_2}
+\ReaderUse{paper-start}{sec:intro}{\GSp_{12}}
+\ReaderUse{sec:elliptic}{sec:intro}{\Q_2}
+\ReaderUse{sec:elliptic}{sec:census}{\Q}
+\ReaderSymbol{sec:elliptic}{E_{\overline{\Q}}}{Geometric elliptic curve}{Smooth plane cubic}{The elliptic curve after extending scalars to an algebraic closure of the rationals.}{}{eq:equal-curve}
+\ReaderSymbol{sec:elliptic}{H^1_{\mathrm{\acute et}}}{First étale cohomology}{Two-dimensional dyadic vector space}{After the indicated twist this gives the elliptic summand in the middle cohomology.}{}{prop:elliptic}
+\ReaderUse{sec:conclusion}{sec:intro}{\Q_2}
+\ReaderUse{sec:conclusion}{sec:intro}{U}
+\ReaderUse{sec:conclusion}{sec:intro}{X_s}
+\ReaderUse{sec:conclusion}{sec:census}{\Q}
+\ReaderSymbol{sec:conclusion}{\C}{Complex numbers}{Field}{Complex points of the smooth fibre give the space used for Betti cohomology.}{}{sec:conclusion}
+\ReaderSymbol{sec:conclusion}{H^3}{Third cohomology}{Rational vector space}{Singular cohomology in degree three of the complex points of the smooth fibre.}{}{sec:conclusion}
+% Coordinate turns and their period
+\ReaderUse{sec:lattice}{sec:intro}{a_i}
+\ReaderUse{sec:lattice}{sec:intro}{s}
+\ReaderSymbol{sec:lattice}{i}{Coordinate index}{Integer from zero through four}{Indexes the five coefficients and the corresponding turns.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:lattice}{I}{Identity operator}{Endomorphism}{The map fixing each vector of the translate lattice.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:lattice}{\phi_q}{Torus function}{Scale-invariant function}{The product of the sum of the inverted coordinates with the sum of the normalized coefficients divided by those coordinates.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:lattice}{y}{Inverted coordinates}{Projective torus point}{The reciprocals of the original coordinates up to common scaling.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:lattice}{a}{Translate index}{Five integers}{The winding vector for the first translate. In the binary distance test its entries are zero or one.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{x}{Even index}{Five-bit string of even weight}{The index of a vector in either parity class, obtained by complementing labels of odd weight.}{}{prop:marked-lattice}
+\ReaderAlias{sec:lattice}{\delta_b}{\delta_a}
+\ReaderAlias{sec:lattice}{v_a}{v_b}
+\ReaderSymbol{sec:lattice}{q}{Coefficient vector}{Five nonzero entries}{The normalized coefficients of the torus equation. In a one-variable estimate the same letter denotes a single coordinate.}{}{sec:lattice}
+\ReaderSymbol{sec:period}{\delta_0^{\rm D}}{Dirac distribution}{Point mass at zero}{The two Dirac factors impose the scale constraint and the equation of the positive sphere.}{}{sec:period}
+\ReaderSymbol{sec:period}{\Gamma}{Gamma function}{Meromorphic function}{The Dirichlet integral on each simplex gives one copy of the gamma quotient.}{}{sec:period}
+\ReaderSymbol{sec:period}{h}{Mellin variables}{Five-component vector}{The coordinates are the Mellin exponents, later treated as square-zero variables in the jet algebra.}{}{sec:period}
+\ReaderSymbol{sec:period}{h_*}{Coefficient index}{Product of the five variables}{Brackets around this symbol extract the coefficient of the squarefree monomial of degree five.}{}{sec:period}
+\ReaderSymbol{sec:period}{D}{Gamma factor}{Element of the jet algebra}{The Mellin transform with its coordinate poles removed, reduced modulo the squares of the variables.}{}{sec:period}
+\ReaderSymbol{sec:period}{D_*}{Unknown coefficient factor}{Element of the jet algebra}{The constant recovered by matching the polynomial in the logarithms to the Mellin transform.}{}{sec:period}
+\ReaderSymbol{sec:period}{r}{Series index}{Five nonnegative integers}{The entries give the exponents of the monomial in the normalized coefficients.}{}{sec:period}
+\ReaderSymbol{sec:period}{r_i}{Component of the series index}{Nonnegative integer}{The exponent in the chosen coordinate of the power series.}{}{sec:period}
+\ReaderSymbol{sec:period}{k}{Total degree}{Nonnegative integer}{The sum of the five components of the series index.}{}{sec:period}
+\ReaderSymbol{sec:period}{c_i}{Ray slope}{Positive real number}{Specifies the exponential decay of a coordinate along a ray approaching zero.}{}{sec:period}
+\ReaderSymbol{sec:period}{R}{Ray parameter}{Real number tending to infinity}{The normalized coordinates decay exponentially in this variable.}{}{sec:period}
+\ReaderSymbol{sec:period}{d_i}{Pole order selected}{One or two}{Determines which Laurent coefficient to extract in each Mellin variable.}{}{sec:period}
+\ReaderSymbol{sec:period}{w_{ij}}{Extraction weight}{Rational number}{A solution of the Vandermonde system selecting a specified Laurent coefficient.}{}{sec:period}
+\ReaderSymbol{sec:period}{j}{Sampling index}{Integer from one through fifteen}{The multiplier of the small step in the sampled Mellin variable.}{}{sec:period}
+\ReaderSymbol{sec:period}{b}{Moment exponent}{Integer from $-2$ through $12$}{The power tested against the extraction weights.}{}{sec:period}
+\ReaderSymbol{sec:period}{\epsilon}{Mellin step}{Small positive real number}{The spacing between samples used to recover the Laurent coefficient.}{}{sec:period}
+\ReaderSymbol{sec:period}{\psi_i}{Mellin test function}{Finite linear combination}{The weighted sum of powers replacing one Mellin monomial.}{}{sec:period}
+\ReaderAlias{sec:period}{h_i}{h_0}
+\ReaderAlias{sec:period}{h_i}{h_4}
+\ReaderSymbol{sec:scale}{D_u}{Euler operator on the ray}{Logarithmic derivative}{The operator $u\partial_u$ used twice to detect the logarithmic term.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{p}{Mass vector}{Five positive entries of sum one}{The probabilities defining the multinomial weights along the ray.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{p'}{Truncated mass vector}{Four entries}{The first four entries of the normalized mass vector.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{w_i}{Logarithmic coordinate}{Real variable}{The displacement from the aligned point, also used as an angle in the torus integral.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{w}{Coordinate vector}{Four independent real entries}{The logarithmic displacements or torus angles after fixing the last coordinate to zero.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{A}{Quadratic form matrix}{Positive definite real matrix}{The diagonal matrix of the first four masses minus their outer product. Its determinant is the product of all five masses.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{k}{Multinomial degree}{Nonnegative integer}{The total size of the multinomial index.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{\beta}{Polar form}{Nondegenerate alternating form on $E$}{The dot product of even binary strings, obtained by polarizing the half-weight quadratic form.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{j}{Hamming distance}{Integer from one through five}{The number of bits that differ between two distinct binary labels.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{w_4}{Fixed coordinate}{Zero}{Fix the common scale at the fifth coordinate. The other four displacements vary.}{}{sec:scale}
+\ReaderUse{sec:scale}{sec:period}{P}
+\ReaderUse{sec:scale}{sec:period}{h}
+\ReaderUse{sec:scale}{sec:period}{H}
+\ReaderUse{sec:scale}{sec:period}{h_*}
+\ReaderUse{sec:scale}{sec:period}{\Gamma}
+\ReaderSymbol{sec:scale}{r}{Summation or radial variable}{Determined by the formula}{In the real integral it is the squared radius. In the multinomial sum it is a five-component index of total degree $k$.}{}{sec:scale}
+\ReaderUse{sec:scale}{sec:period}{r_i}
+\ReaderSymbol{sec:scale}{q}{Half-weight form}{Quadratic form on the even binary strings}{Count the ones in the binary string, divide by two and reduce modulo two.}{}{prop:marked-lattice}
+% Inertia on the signed line
+\ReaderSymbol{sec:local}{i}{Coefficient index}{Zero through four}{Indexes the five normalized coefficients and their coordinate turns.}{}{sec:labels}
+\ReaderUse{sec:local}{sec:intro}{a}
+\ReaderUse{sec:local}{sec:intro}{\Q_2}
+\ReaderUse{sec:local}{sec:intro}{\GSp_{12}}
+\ReaderUse{sec:local}{sec:census}{\Q}
+\ReaderUse{sec:local}{sec:lattice}{T_i}
+\ReaderUse{sec:local}{sec:lattice}{q_i}
+\ReaderUse{sec:local}{sec:lattice}{\delta}
+\ReaderUse{sec:local}{sec:lattice}{J}
+\ReaderUse{sec:local}{sec:lattice}{I}
+\ReaderSymbol{sec:local}{z}{Signed coordinate}{Coordinate on the punctured line}{The variable on the signed line specializes to a chosen algebraic square root of $s$ at a section.}{}{sec:labels}
+\ReaderUse{sec:local}{sec:reduction}{s}
+\ReaderUse{sec:local}{sec:reduction}{A}
+\ReaderUse{sec:local}{sec:reduction}{B}
+\ReaderUse{sec:local}{sec:reduction}{m}
+\ReaderAlias{sec:local}{v_a}{v_b}
+\ReaderAlias{sec:local}{v_a}{v_{31-a}}
+\ReaderAlias{sec:local}{v_a}{v_0}
+\ReaderAlias{sec:local}{v_a}{v_{31}}
+\ReaderSymbol{sec:local}{x}{Shear argument}{Element of the reduced space}{The vector on which the reduced transvection operator acts.}{}{sec:local}
+\ReaderSymbol{sec:local}{\Q_p}{Local field}{Completion of the rationals}{The field at the odd rational prime in the isolated-threshold test.}{}{sec:local}
+\ReaderSymbol{sec:local}{\ord_p}{Prime valuation}{Integer on nonzero elements of $\Q_p$}{The valuation on the local field normalized to take value one at $p$.}{}{lem:isolated}
+\ReaderSymbol{sec:local}{\ord_2}{Dyadic valuation}{Integer on nonzero rational numbers}{The exponent of two in the contact order controls the precision needed for division.}{}{sec:local}
+\ReaderSymbol{sec:local}{n}{Precision or denominator}{Positive integer}{The exponent of two in the torsion quotient and root cover. In the reduced fraction $z=m/n$ it denotes the denominator.}{}{sec:local}
+\ReaderSymbol{sec:local}{u}{Local parameter}{Function on the signed line}{Subtract the isolated signed threshold from the line coordinate.}{}{sec:local}
+\ReaderSymbol{sec:local}{y}{Root coordinate}{Local parameter on the cover}{A root of $u$ of degree $2^n$ that kills the meridian action at the chosen precision.}{}{sec:local}
+\ReaderSymbol{sec:local}{b}{Second label or comparison point}{Determined by context}{In $v_b$ the index is a binary label. As a section it is an integral point avoiding all punctures in reduction.}{}{sec:local}
+\ReaderSymbol{sec:local}{t}{Signed threshold}{Odd integer between $-31$ and $31$}{A signed sum of the masses, with either sign allowed in the valuation formula.}{}{sec:local}
+\ReaderSymbol{sec:local}{h}{Valuation or conjugating element}{Integer or group element}{In the local valuation formula this is the exponent of the prime in the numerator. In the spanning argument it is an element of $H$ conjugating a transvection.}{}{sec:many}
+\ReaderSymbol{sec:local}{k}{Half valuation}{Nonnegative integer}{Half the exponent of the prime in the numerator when that exponent is even.}{}{sec:local}
+\ReaderSymbol{sec:local}{w}{Local unit or primitive lift}{Local field element or lattice vector}{In the valuation formula divide $z$ by $p^k$ to obtain the unit. In the component argument the letter denotes a primitive lift of the initial direction.}{}{sec:many}
+\ReaderSymbol{sec:local}{v}{Starting direction}{Nonzero element of the reduced space}{The reduction of a primitive vector on the initial isolated line.}{}{lem:span}
+\ReaderSymbol{sec:local}{H}{Closed transvection group}{Subgroup of the symplectic kernel}{The closed group generated by the transvections on the connected spanning family of lines.}{}{lem:span}
+\ReaderSymbol{sec:local}{T}{Chosen transvection}{Nonidentity element of the closed group}{Conjugating its difference from the identity generates the Lie algebra linearly.}{}{lem:span}
+% The remaining two parameters
+\ReaderUse{sec:last}{sec:intro}{\Q_2}
+\ReaderUse{sec:last}{sec:intro}{\GSp_{12}}
+\ReaderUse{sec:last}{sec:intro}{a}
+\ReaderUse{sec:last}{sec:census}{\Q}
+\ReaderUse{sec:last}{sec:lattice}{L}
+\ReaderUse{sec:last}{sec:lattice}{J}
+\ReaderSymbol{sec:last}{I}{Identity operator}{Endomorphism}{The identity on the marked lattice or its reduction. In the adjoint difference it is the identity on the space of endomorphisms.}{}{sec:last}
+\ReaderUse{sec:last}{sec:lattice}{B_0}
+\ReaderUse{sec:last}{sec:local}{R_a}
+\ReaderAlias{sec:last}{t_a}{t_4}
+\ReaderSymbol{sec:last}{g}{Arithmetic action}{Automorphism of the dyadic lattice}{A Galois element acting on the marked fibre. At the second parameter it denotes one of the chosen inertia elements.}{}{prop:last-two}
+\ReaderSymbol{sec:last}{v}{Vanishing vector}{Primitive lattice vector}{The vector in the transvection formula $D_v(x)=J(x,v)v$ at the comparison point $z=8$.}{}{sec:last}
+\ReaderSymbol{sec:last}{w}{Geometric translate}{Primitive lattice vector}{The image of the marked vanishing vector under the geometric change of path.}{}{prop:last-two}
+\ReaderSymbol{sec:last}{\varepsilon}{Orientation sign}{One or minus one}{The sign in the transvection formula depends on the convention for the intersection form.}{}{prop:last-two}
+\ReaderSymbol{sec:last}{M}{Second inertia operator}{Endomorphism of the reduced space}{A second divided inertia action used to form commutators with the first.}{}{prop:last-two}
+\ReaderSymbol{sec:last}{X}{Lie algebra element}{Endomorphism in the indicated coefficient field}{First a variable in the closure under brackets, then an element orthogonal to the hypothesized proper subalgebra for the trace form.}{}{prop:last-two}
+\ReaderSymbol{sec:last}{d}{Codimension}{Integer from one through five under the contradiction hypothesis}{The difference between the dimensions of the ambient symplectic Lie algebra and a proposed proper subalgebra.}{}{prop:last-two}
+\ReaderSymbol{sec:last}{x}{Vector argument}{In the space on which the displayed map acts}{An input to a shear, or in the adjoint argument a vector independent of its image under the chosen endomorphism.}{}{prop:last-two}
+\ReaderSymbol{sec:last}{y}{Second vector}{Dyadic vector of dimension twelve}{The variable in the symmetric product with the fixed first vector.}{}{prop:last-two}
+\ReaderSymbol{sec:last}{\F_2}{Binary field}{Field with two elements}{The residue field for rank calculations on the reduced translate lattice.}{}{prop:last-two}
+\ReaderSymbol{sec:last}{\mathfrak{sp}_{12}}{Symplectic Lie algebra}{Dimension $78$}{The infinitesimal endomorphisms preserving the alternating form.}{}{prop:last-two}
+\ReaderSymbol{sec:elliptic}{a_0}{Squared mass}{One of $1,4,16,64,256$}{The entry with index zero through four in the original ordering before adjoining $s$.}{}{eq:pencil}
+\ReaderAlias{sec:elliptic}{a_0}{a_1}
+\ReaderAlias{sec:elliptic}{a_0}{a_2}
+\ReaderAlias{sec:elliptic}{a_0}{a_3}
+\ReaderAlias{sec:elliptic}{a_0}{a_4}
+\ReaderSymbol{sec:intro}{H^3}{Middle cohomology}{Third cohomology of the geometric fibre}{The Galois image in this paper concerns the full degree-three étale cohomology with dyadic coefficients.}{}{thm:rational-image}
+\ReaderSymbol{sec:lattice}{q(x)}{Quadratic value}{Value in $\F_2$}{Half the weight of the even label reduced modulo two.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:lattice}{\Z}{Integers}{Ring}{The winding numbers of the five coordinate paths are integers.}{}{sec:lattice}
+\ReaderSymbol{sec:lattice}{\Z_2}{Dyadic integers}{Complete valuation ring}{The coefficient ring of the marked lattice.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:lattice}{\F_2}{Binary field}{Field with two elements}{The even strings are vectors over this field.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:lattice}{b_i}{Winding number}{Integer}{The number of positive turns of a single normalized coefficient, with negative numbers giving inverse turns.}{}{sec:lattice}
+\ReaderSymbol{sec:period}{dy_i}{Coordinate differential}{One-form}{The differential of an inverted coordinate, divided by that coordinate in the logarithmic measure.}{}{eq:period}
+\ReaderSymbol{sec:period}{dq_i}{Coefficient differential}{One-form}{The differential of a normalized coefficient in the Mellin integral.}{}{eq:mellin}
+\ReaderSymbol{sec:period}{d\log}{Logarithmic differential}{One-form operator}{Applied to the sum of the inverted coordinates, it separates the scaling variable.}{}{eq:period}
+\ReaderSymbol{sec:period}{\C}{Complex numbers}{Field}{The scalar field of the jet algebra.}{}{sec:period}
+\ReaderSymbol{sec:period}{\mathbf1_{b=-d_i}}{Indicator}{Zero or one}{The right side of the moment system is one precisely when the exponent selects the desired pole order.}{}{lem:series}
+\ReaderSymbol{sec:scale}{h_i}{Jet variable}{Square-zero element of the jet algebra}{The formal variable in the factorial ratios inherited from the Mellin integral.}{}{sec:period}
+\ReaderSymbol{sec:scale}{\mathrm i}{Imaginary unit}{Square root of minus one}{A positive circuit adds $2\pi\mathrm i$ to a logarithm.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{t}{Transpose}{Matrix superscript}{Transposition turns the column of the first four coordinates into a row.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{e}{Exponential base}{Positive real constant}{The base of the natural logarithm, used to pass between logarithmic and multiplicative coordinates.}{}{sec:scale}
+\ReaderSymbol{sec:local}{\Z_p}{Local integers}{Valuation ring}{The ring of integral elements of the completion of the rationals at the odd prime.}{}{lem:isolated}
+\ReaderAlias{sec:last}{D_v}{D_{gv}}
+\ReaderUse{sec:last}{sec:lattice}{\Z_2}
+\ReaderSymbol{sec:last}{v_a}{Reduced direction}{Element of $V$}{The marked vanishing cycle modulo twice the translate lattice, indexed by the bits of the label.}{}{prop:marked-lattice}
+\ReaderAlias{sec:last}{v_a}{v_4}
+\ReaderAlias{sec:last}{v_a}{v_{27}}
+\ReaderSymbol{sec:scale}{b}{Winding vector}{Five integers}{The exponents of the coordinate turns. For the binary distance test these are the bits of the second label.}{}{sec:lattice}
+\ReaderSymbol{sec:scale}{i}{Coordinate index}{Integer from zero through four}{The index in a mass, angular coordinate or product. The upright letter in the phase denotes the imaginary unit.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{u}{Ray coordinate}{Between zero and one}{The aligned threshold occurs at one.}{}{sec:scale}
+\ReaderSymbol{sec:scale}{y}{Second even index}{Element of $E$}{The second index in the cross pairing between the two parity classes.}{}{prop:marked-lattice}
+\ReaderSymbol{sec:lattice}{O}{Asymptotic bound}{Landau notation}{The magnitude of the error is bounded by a constant times the indicated quantity in the stated limit.}{}{sec:lattice}
+\ReaderSymbol{sec:scale}{\partial_u}{Ray derivative}{Differential operator}{Differentiate with respect to the scalar parameter along the chosen ray.}{}{sec:scale}
+\ReaderSymbol{sec:geometry}{\mathbf P^1}{Projective line}{One-dimensional projective space}{Each ratio has a value here, including infinity.}{}{sec:geometry}
+\ReaderSymbol{sec:elliptic}{\mathbf P^1}{Ruling}{Projective line}{Completing the free ratio adds the two ends of each ruling.}{}{prop:elliptic}
+\ReaderSymbol{sec:scale}{\pi}{Circle constant}{Positive real number}{A logarithm gains $2\pi\mathrm i$ in one positive turn.}{}{sec:scale}
+\ReaderSymbol{sec:period}{\Re}{Real part}{Real-valued operator}{Positive real parts of the exponents ensure convergence of the Mellin integral.}{}{eq:mellin}
+\ReaderSymbol{sec:census}{(B_0(\xi,v_a))_a}{Pairing coordinates}{Thirty-two binary entries}{Pair the vector with every labelled translate. The translates span and the form is perfect, so these entries determine the vector.}{}{prop:census}

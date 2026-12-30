@@ -1,0 +1,19 @@
+{
+  "schema": "sunset-rational-evidence-v1",
+  "evidence": {
+    "units": {
+      "role": "Reconstructs candidates from primitive triples and tests the connected span.",
+      "checksum_manifest": "verification/units.sha256",
+      "commands": [
+        "bash verification/check.sh"
+      ]
+    },
+    "last": {
+      "role": "Checks the Frobenius span for 153 and the Lie rank for 217.",
+      "checksum_manifest": "verification/nonsquare.sha256",
+      "commands": [
+        "bash verification/check.sh"
+      ]
+    }
+  }
+}

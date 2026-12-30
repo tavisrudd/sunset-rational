@@ -1,0 +1,97 @@
+\section{A common resolution of the pencil}\label{sec:geometry}\ReaderFocus{prop:model}
+
+Two thresholds can coincide in a residue field and produce several
+nodes in the torus. To read off inertia there, we first remove the
+singularities at the boundary. Their local equations are the same
+for all nonzero coefficients, so one resolution works for the family.
+
+Allow the five coefficients $a_i$ in \eqref{eq:pencil} to vary.
+Use the permutohedral compactification of the projective torus,
+the closure of the map recording the ten ratios of pairs of coordinates
+in $(\mathbf P^1)^{10}$. Each ordering of the coordinates gives a
+chart by requiring the four consecutive ratios to be finite. These
+charts cover since the finite ratios define a total preorder, and
+every other ratio in the chosen order is a product of consecutive
+ones. Each chart is therefore affine four-space. Relabel the
+coordinates and coefficients in the chosen order. Put $u_j=x_j/x_{j-1}$
+for $1\le j\le4$. Clearing the denominators gives the closure
+\begin{equation}\label{eq:chart}
+  FG=s u_1u_2u_3u_4,\qquad
+  F=a_0+\sum_{j=1}^4 a_j u_1\cdots u_j,\qquad
+  G=1+\sum_{j=1}^4 u_j\cdots u_4 .
+\end{equation}
+Indeed the left side is generically nonzero on each coordinate
+divisor. On the divisor $u_2=0$ take the component $F=0$.
+It depends only on the unordered pair of initial indices, since
+its equation there is $a_0+a_1u_1=0$. Blow up these ten surfaces
+to obtain $X_s$. This is the construction of Hulek and Verrill
+\cite[\S2.2, Definitions 3.15 and 3.18]{HV} with their
+$i+1$-st homogeneous coordinate equal to $1/x_i$.
+
+\begin{proposition}\label{prop:model}
+Over the base where $2$, the five coefficients and $s$ are
+invertible, the projective family $X_s$ is smooth at the boundary.
+In each geometric fibre its singular points correspond to
+\[
+   s=\Bigl(\sum_{i=0}^4\epsilon_i\sqrt{a_i}\Bigr)^2,
+   \qquad \epsilon_i\in\{1,-1\},
+\]
+one ordinary double point for each such sign choice modulo overall
+negation. Every smooth complex fibre has third Hodge numbers
+$(1,5,5,1)$. In particular $V_s$ has dimension twelve.
+\uses{eq:pencil,eq:chart}
+\end{proposition}\ReaderCites{HV,Hartshorne}
+\begin{proof}
+On the torus, logarithmic differentiation forces all $a_i x_i^2$
+to coincide, since both sums in \eqref{eq:pencil} are nonzero.
+Rescale to $x_i=\epsilon_i/\sqrt{a_i}$. This gives exactly the
+stated sign condition. Put $b_i=\epsilon_i\sqrt{a_i}$. Under
+$x_i\mapsto x_i(1+h_i)$ the quadratic part at the critical point is
+\[
+  \Bigl(\sum_i b_i\Bigr)\sum_i b_i h_i^2-
+  \Bigl(\sum_i b_i h_i\Bigr)^2 .
+\]
+Its radical consists of the common scaling direction since
+$\sum_i b_i\ne0$. This proves the node assertion on the projective
+torus.
+
+At the boundary let $r$ and $l$ be the first and last indices of a
+vanishing ratio. If $F=0$ then $r>1$ and the derivative in $u_{r-1}$
+is a unit. If $G=0$ then $l<4$ and the derivative in $u_{l+1}$
+is a unit. When both vanish the derivatives are independent, since
+$F$ on this stratum uses only the ratios before $r$ and $G$ only
+those after $l$. The Jacobian of \eqref{eq:chart} can therefore
+vanish only at $F=G=u_2=u_3=0$. Here $u_1u_4$ is a unit, and
+\[
+   f=F,\qquad g=G/(s u_1u_4),\qquad y=u_2,\qquad w=u_3
+\]
+are relative local coordinates in which $fg=yw$.
+
+Two distinct initial pairs cannot occur in the same flag, so the
+ten centres are disjoint. At a boundary node the
+blowup of $(f,y)$ has charts $y=fh,\ g=hw$ and $f=yk,\ w=kg$.
+Both are smooth, with a projective line above the node. Elsewhere
+the centre is Cartier. Indeed, where $G$ is a unit the equation
+eliminates $F$, and where both vanish away from the nodes it
+eliminates the sole vanishing ratio. Thus the resolution is small,
+meaning that it contracts no divisor.
+
+For the rank, the discriminant parametrization in
+\cite[Lemma 3.7]{HV} is precisely the signed-root condition above.
+Hulek and Verrill compute $h^{2,1}=5$ on its complement
+\cite[Propositions 3.19 and 4.8]{HV}. To see the canonical bundle
+directly, the rational function obtained by subtracting $s$ in
+\eqref{eq:pencil} has a simple pole along every toric boundary
+divisor by \eqref{eq:chart}. The logarithmic volume form
+$\bigwedge_{j=1}^4 du_j/u_j$ has the same poles and no zeros.
+Their quotient has a residue generating the canonical bundle on
+the smooth locus of the closure by adjunction~\cite[II.8]{Hartshorne}. It extends without
+zeros or poles on the small resolution, since the exceptional
+curves have codimension two. The ideal sheaf of the closure
+is the ambient canonical bundle. Its first cohomology vanishes by
+Serre duality~\cite[III.7]{Hartshorne} on the smooth projective rational fourfold, so the
+ideal sequence gives connectedness. The resolution has connected fibres.
+Hence $h^{3,0}=1$, and Hodge symmetry and comparison give the
+asserted dimension.
+\uses{eq:pencil,eq:chart}
+\end{proof}
