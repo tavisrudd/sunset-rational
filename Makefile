@@ -1,5 +1,6 @@
 SHELL := /bin/bash
-ENV = nix develop 'path:.\#manuscript-pdf' --command
+# toolchain/ holds only the flake files, so Nix does not copy the paper into its store.
+ENV = nix develop 'path:./toolchain\#manuscript-pdf' --command
 .PHONY: all manuscript check
 all: check
 manuscript:
